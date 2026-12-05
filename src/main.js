@@ -1,9 +1,8 @@
 // ============================================================================
-// CineFlex — Entry Point Bootstrapping Pure Vanilla HTML, CSS & JavaScript
+// CineFlex — Pure JavaScript Entry Point (HTML5 + CSS3 + Vanilla JS)
 // ============================================================================
 
 import './styles.css';
-// @ts-ignore - Pure Vanilla JS module
 import { initCineFlex } from './app.js';
 
 if (document.readyState === 'loading') {
