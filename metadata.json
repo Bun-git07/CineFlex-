@@ -1,0 +1,6 @@
+{
+  "name": "CineFlex — Cinema Booking & Digital Store",
+  "description": "Unified luxury cinema seat reservation and 4K HDR digital movie & series storefront with Pro, Gold, and Diamond VIP membership perks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
