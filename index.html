@@ -24,7 +24,4646 @@
     <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="cineflex-shell">
+        <!-- ============================================================== -->
+        <!-- 1. Static HTML Top Bar Header & Workspace Sub-Toolbar          -->
+        <!-- ============================================================== -->
+        
+    <header class="site-header">
+      <div class="top-bar-inner">
+        <!-- Zone 1: Single-line Brand Wordmark -->
+        <a href="#home" class="brand-wordmark" data-action="nav" data-view="home">
+          Cine<span class="brand-flex">Flex</span>
+        </a>
+
+        <!-- Zone 2: 5 Single-Line Navigation Links -->
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <button type="button" class="nav-link active" data-action="nav" data-view="home">
+            Home &amp; Discovery
+          </button>
+          <button type="button" class="nav-link " data-action="nav" data-view="booking">
+            In Theaters &amp; Bookings
+          </button>
+          <button type="button" class="nav-link " data-action="nav" data-view="digital">
+            Digital Store
+          </button>
+          <button type="button" class="nav-link " data-action="nav" data-view="library">
+            My Library (2)
+          </button>
+          <button type="button" class="nav-link " data-action="nav" data-view="membership">
+            Membership &amp; Contact
+          </button>
+        </nav>
+
+        <!-- Zone 3: 1 Primary Action Button -->
+        <div class="header-action-zone">
+          <button
+            type="button"
+            class="btn-account-tier tier-diamond"
+            data-action="open-auth-modal"
+            title="Manage Account, Tier Perks & Booking History"
+          >
+            <span>❖ DIAMOND VIP · Alexander V.</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Workspace Sub-Toolbar -->
+      <div class="workspace-subbar">
+        <div class="subbar-inner">
+          <div class="mode-switch-group" role="group" aria-label="Experience Mode Switch">
+            <button
+              type="button"
+              class="mode-btn active"
+              data-action="switch-experience-mode"
+              data-mode="theaters"
+            >
+              THEATERS
+            </button>
+            <button
+              type="button"
+              class="mode-btn "
+              data-action="switch-experience-mode"
+              data-mode="vod"
+            >
+              DIGITAL VOD
+            </button>
+          </div>
+
+          <div class="global-search-box">
+            <span class="search-icon-prefix">⌕</span>
+            <input
+              type="search"
+              id="global-search-input"
+              class="global-search-input"
+              placeholder="Search movies, series, genres or years..."
+              value=""
+              aria-label="Search movies and series"
+            />
+            <span class="search-kbd-hint">⌘K</span>
+          </div>
+
+          <div class="subbar-utilities">
+            <button type="button" class="utility-btn" data-action="quick-cycle-tier" title="Click to test Pro, Gold, and Diamond VIP discounts live">
+              <span>Tier:</span>
+              <span class="utility-count">Diamond VIP</span>
+              <span>↻</span>
+            </button>
+            <button type="button" class="utility-btn" data-action="nav" data-view="library">
+              <span>Wishlist</span>
+              <span class="utility-count">2</span>
+            </button>
+            <button type="button" class="utility-btn" data-action="nav" data-view="booking">
+              <span>Active Seats</span>
+              <span class="utility-count">2</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+  
+
+        <!-- ============================================================== -->
+        <!-- 2. View 1: Home & Discovery (Hero, Movies, Series, Club Tiers) -->
+        <!-- ============================================================== -->
+        <div id="html-view-home" data-view-section="home">
+          
+    <main class="container">
+      <!-- Hero Spotlight -->
+      <section class="hero-spotlight" aria-label="Featured Release Spotlight">
+        <div class="hero-content-col">
+          <div class="hero-kicker-row">
+            <span>NOW IN THEATERS (IMAX 3D)</span>
+            <span class="hero-kicker-sep">·</span>
+            <span class="hero-kicker-vod">EPISODES 1–3 DIGITAL VOD</span>
+            <span class="hero-kicker-sep">·</span>
+            <span class="hero-kicker-rating">★ 9.6 IMDB</span>
+          </div>
+
+          <h1 class="hero-title">
+            AVENGERS :
+            <span class="hero-title-accent">DOOMSDAY</span>
+          </h1>
+
+          <p class="hero-synopsis">Directed by the Russo Brothers, Robert Downey Jr. returns as Victor Von Doom in the monumental 2026 Marvel crossover event. Heroes across fractured realities unite in breathtaking IMAX 3D Laser and synchronized 4DX kinetic motion.</p>
+
+          <div class="hero-meta-line">
+            <span><strong>Dir. Anthony &amp; Joe Russo</strong></span>
+            <span>·</span>
+            <span>2h 54m</span>
+            <span>·</span>
+            <span>Action / Sci-Fi / Multiverse</span>
+            <span>·</span>
+            <span>NC-16+</span>
+          </div>
+
+          <div class="hero-actions-row">
+            <button
+              type="button"
+              class="btn-primary-gold"
+              data-action="book-movie-hero"
+              data-movie-id="movie-cyber-odyssey"
+            >
+              <span>Book Cinema Tickets</span>
+            </button>
+            <button
+              type="button"
+              class="btn-secondary-dark"
+              data-action="open-series-detail"
+              data-series-id="series-neon-frontier"
+            >
+              <span>▶ Stream Stranger Things S5 Ep. 1 (FREE VIP)</span>
+            </button>
+            <button
+              type="button"
+              class="btn-secondary-dark"
+              data-action="play-trailer"
+              data-title="AVENGERS : DOOMSDAY"
+              data-subtitle="Official 4K IMAX Laser Trailer"
+            >
+              <span>Trailer</span>
+            </button>
+          </div>
+
+          <div class="hero-vip-callout">
+            <div class="hero-vip-text">
+              <strong>❖ VIP DIAMOND PRIVILEGE</strong>
+              Diamond members unlock 25%–30% instant discount on all IMAX bookings + zero-fee VOD streaming &amp; free snacks.
+            </div>
+            <button type="button" class="btn-claim-mini" data-action="nav" data-view="membership">
+              CLAIM PERK
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-artwork-col">
+          <img
+            src="/assets/aistudio/CineFlex_2459fae2.jpg"
+            data-crop-key="hero_cyber_odyssey"
+            alt="AVENGERS : DOOMSDAY"
+            class="hero-artwork-img"
+            referrerPolicy="no-referrer"
+          />
+          <div class="hero-artwork-scrim"></div>
+          <div class="hero-dots" role="tablist" aria-label="Spotlight Slides">
+            
+                <button
+                  type="button"
+                  class="hero-dot active"
+                  data-action="set-hero-slide"
+                  data-index="0"
+                  aria-label="Slide 1: DOOMSDAY"
+                ></button>
+              
+                <button
+                  type="button"
+                  class="hero-dot "
+                  data-action="set-hero-slide"
+                  data-index="1"
+                  aria-label="Slide 2: RESURGENCE PART II"
+                ></button>
+              
+                <button
+                  type="button"
+                  class="hero-dot "
+                  data-action="set-hero-slide"
+                  data-index="2"
+                  aria-label="Slide 3: A CHRISTMAS CAROL"
+                ></button>
+              
+          </div>
+        </div>
+      </section>
+
+      <!-- Cinema, Date & Hall Format Bar -->
+      <section class="booking-filter-panel" aria-label="Cinema Showtime and Format Filters">
+        <div class="filter-top-row">
+          <div class="mode-switch-group">
+            <button
+              type="button"
+              class="mode-btn active"
+              data-action="set-browse-mode"
+              data-mode="theaters"
+            >
+              In Theaters (Cinema)
+            </button>
+            <button
+              type="button"
+              class="mode-btn "
+              data-action="set-browse-mode"
+              data-mode="vod"
+            >
+              Digital Episode Store (VOD)
+            </button>
+          </div>
+
+          <div class="cinema-selector-box">
+            <div>
+              <span class="cinema-selector-label">CURRENT CINEMA</span>
+              <select class="cinema-select-dropdown" id="home-cinema-select" aria-label="Select Cinema Location">
+                <option value="Legend Cinema – Eden Garden" selected>Legend Cinema – Eden Garden</option><option value="Legend Cinema – Midtown Mall" >Legend Cinema – Midtown Mall</option><option value="CineFlex IMAX Plex – Sorya Center" >CineFlex IMAX Plex – Sorya Center</option><option value="CineFlex VIP Lounge – Chip Mong 271" >CineFlex VIP Lounge – Chip Mong 271</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bottom-row">
+          <div class="date-strip" role="group" aria-label="Showtime Dates">
+            
+                <button
+                  type="button"
+                  class="date-btn active"
+                  data-action="select-date"
+                  data-date-id="2026-12-07"
+                >
+                  <span class="date-day-label">TODAY</span>
+                  <span class="date-num-label">07</span>
+                  <span class="date-month-label">DEC</span>
+                </button>
+              
+                <button
+                  type="button"
+                  class="date-btn "
+                  data-action="select-date"
+                  data-date-id="2026-11-20"
+                >
+                  <span class="date-day-label">FRI</span>
+                  <span class="date-num-label">08</span>
+                  <span class="date-month-label">DEC</span>
+                </button>
+              
+                <button
+                  type="button"
+                  class="date-btn "
+                  data-action="select-date"
+                  data-date-id="2026-11-21"
+                >
+                  <span class="date-day-label">SAT</span>
+                  <span class="date-num-label">09</span>
+                  <span class="date-month-label">DEC</span>
+                </button>
+              
+                <button
+                  type="button"
+                  class="date-btn "
+                  data-action="select-date"
+                  data-date-id="2026-11-22"
+                >
+                  <span class="date-day-label">SUN</span>
+                  <span class="date-num-label">10</span>
+                  <span class="date-month-label">DEC</span>
+                </button>
+              
+                <button
+                  type="button"
+                  class="date-btn "
+                  data-action="select-date"
+                  data-date-id="2026-11-23"
+                >
+                  <span class="date-day-label">MON</span>
+                  <span class="date-num-label">11</span>
+                  <span class="date-month-label">DEC</span>
+                </button>
+              
+                <button
+                  type="button"
+                  class="date-btn "
+                  data-action="select-date"
+                  data-date-id="2026-11-24"
+                >
+                  <span class="date-day-label">TUE</span>
+                  <span class="date-num-label">12</span>
+                  <span class="date-month-label">DEC</span>
+                </button>
+              
+          </div>
+
+          <div class="format-tabs-group" role="group" aria-label="Cinema Format Filter">
+            <span class="format-group-title">FORMAT:</span>
+            
+                <button
+                  type="button"
+                  class="format-tab active"
+                  data-action="select-format"
+                  data-format="All Formats"
+                >
+                  All Formats
+                </button>
+              
+                <button
+                  type="button"
+                  class="format-tab "
+                  data-action="select-format"
+                  data-format="IMAX Laser"
+                >
+                  IMAX Laser
+                </button>
+              
+                <button
+                  type="button"
+                  class="format-tab "
+                  data-action="select-format"
+                  data-format="4DX Kinetic"
+                >
+                  4DX Kinetic
+                </button>
+              
+                <button
+                  type="button"
+                  class="format-tab "
+                  data-action="select-format"
+                  data-format="ScreenX 270°"
+                >
+                  ScreenX 270°
+                </button>
+              
+                <button
+                  type="button"
+                  class="format-tab "
+                  data-action="select-format"
+                  data-format="VIP Gold Class"
+                >
+                  VIP Gold Class
+                </button>
+              
+          </div>
+        </div>
+      </section>
+
+      <!-- Theatrical Premieres: Now Showing & Coming Soon -->
+      <section class="content-section" id="theatrical-section">
+        <div class="section-header-bar">
+          <div>
+            <div class="section-kicker">THEATRICAL PREMIERES</div>
+            <h2 class="section-title">Now Showing in Theaters</h2>
+          </div>
+
+          <div class="section-header-controls">
+            <div class="mode-switch-group">
+              <button
+                type="button"
+                class="mode-btn active"
+                data-action="set-movie-status"
+                data-status="all"
+              >
+                All (8)
+              </button>
+              <button
+                type="button"
+                class="mode-btn "
+                data-action="set-movie-status"
+                data-status="now_showing"
+              >
+                Now Showing
+              </button>
+              <button
+                type="button"
+                class="mode-btn "
+                data-action="set-movie-status"
+                data-status="coming_soon"
+              >
+                Coming Soon
+              </button>
+            </div>
+
+            <select class="filter-select-mini" id="home-genre-filter" aria-label="Filter by Genre">
+              <option value="all" selected>All Genres</option>
+              <option value="Sci-Fi" >Sci-Fi</option>
+              <option value="Fantasy" >Fantasy</option>
+              <option value="Action" >Action</option>
+              <option value="Horror" >Horror / Mystery</option>
+              <option value="Animation" >Animation</option>
+            </select>
+
+            <select class="filter-select-mini" id="home-year-filter" aria-label="Filter by Year">
+              <option value="all" selected>All Years</option>
+              <option value="2026" >2026 Releases</option>
+              <option value="2025" >2025 Releases</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="movies-grid-4">
+                
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/src/assets/images/poster_the_odyssey_1796709659131.jpg"
+          data-crop-key="poster_ebenezer"
+          alt="The Odyssey (IMAX 70mm)"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 9.1 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">Audience 96%</span>
+          </div>
+          <div class="poster-format-tag">
+            IMAX LASER
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">Dolby Atmos</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn "
+          data-action="toggle-wishlist"
+          data-item-id="movie-ebenezer"
+          aria-label="Toggle Wishlist for The Odyssey (IMAX 70mm)"
+          title="Add to Wishlist"
+        >
+          ♡
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="The Odyssey (IMAX 70mm)">The Odyssey (IMAX 70mm)</h3>
+        <div class="movie-card-meta">
+          <span>Fantasy / Drama</span>
+          <span>·</span>
+          <span>2h 12m</span>
+          <span>·</span>
+          <span>G-13</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="The Odyssey (IMAX 70mm)"
+            data-subtitle="IMAX LASER Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-ebenezer"
+                  data-time="12:45 PM"
+                  
+                >
+                  12:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-ebenezer"
+                  data-time="03:30 PM"
+                  
+                >
+                  03:30 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-ebenezer"
+                  data-time="06:15 PM"
+                  
+                >
+                  06:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn featured-slot"
+                  data-action="pick-showtime"
+                  data-movie-id="movie-ebenezer"
+                  data-time="09:00 PM"
+                  
+                >
+                  09:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-ebenezer"
+                  data-time="11:30 PM"
+                  
+                >
+                  11:30 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-ebenezer"
+                  data-time="Sold Out"
+                  disabled
+                >
+                  Sold Out
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/src/assets/images/poster_avatar_fire_ash_1796709969335.jpg"
+          data-crop-key="poster_dune"
+          alt="Avatar: Fire and Ash"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 8.8 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">Trending</span>
+          </div>
+          <div class="poster-format-tag">
+            IMAX 70MM
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">4DX</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn wishlisted"
+          data-action="toggle-wishlist"
+          data-item-id="movie-dune"
+          aria-label="Toggle Wishlist for Avatar: Fire and Ash"
+          title="Saved in Wishlist"
+        >
+          ♥
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Avatar: Fire and Ash">Avatar: Fire and Ash</h3>
+        <div class="movie-card-meta">
+          <span>Sci-Fi / Adventure</span>
+          <span>·</span>
+          <span>2h 46m</span>
+          <span>·</span>
+          <span>PG-13</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Avatar: Fire and Ash"
+            data-subtitle="IMAX 70MM Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="01:15 PM"
+                  
+                >
+                  01:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="04:45 PM"
+                  
+                >
+                  04:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="08:00 PM"
+                  
+                >
+                  08:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="10:15 PM"
+                  
+                >
+                  10:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="11:45 PM"
+                  
+                >
+                  11:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="01:00 AM"
+                  
+                >
+                  01:00 AM
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/src/assets/images/poster_superman_legacy_1796709649978.jpg"
+          data-crop-key="poster_phantom"
+          alt="Superman (DCU Chapter One)"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 8.4 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">R-18+</span>
+          </div>
+          <div class="poster-format-tag">
+            SCREENX
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">GOLD CLASS</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn "
+          data-action="toggle-wishlist"
+          data-item-id="movie-phantom"
+          aria-label="Toggle Wishlist for Superman (DCU Chapter One)"
+          title="Add to Wishlist"
+        >
+          ♡
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Superman (DCU Chapter One)">Superman (DCU Chapter One)</h3>
+        <div class="movie-card-meta">
+          <span>Horror / Mystery</span>
+          <span>·</span>
+          <span>1h 54m</span>
+          <span>·</span>
+          <span>R-18+</span>
+          <span>·</span><span style="color:var(--accent-gold);font-weight:600;">Khmer Sub</span>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Superman (DCU Chapter One)"
+            data-subtitle="SCREENX Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-phantom"
+                  data-time="02:00 PM"
+                  
+                >
+                  02:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-phantom"
+                  data-time="05:00 PM"
+                  
+                >
+                  05:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-phantom"
+                  data-time="07:45 PM"
+                  
+                >
+                  07:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-phantom"
+                  data-time="09:45 PM"
+                  
+                >
+                  09:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-phantom"
+                  data-time="11:15 PM"
+                  
+                >
+                  11:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-phantom"
+                  data-time="00:30 AM"
+                  
+                >
+                  00:30 AM
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/assets/aistudio/CineFlex_2459fae2.jpg"
+          data-crop-key="poster_starlight"
+          alt="Zootopia 2"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 9.3 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">Family Choice</span>
+          </div>
+          <div class="poster-format-tag">
+            LASER 3D
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">DOLBY</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn "
+          data-action="toggle-wishlist"
+          data-item-id="movie-starlight"
+          aria-label="Toggle Wishlist for Zootopia 2"
+          title="Add to Wishlist"
+        >
+          ♡
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Zootopia 2">Zootopia 2</h3>
+        <div class="movie-card-meta">
+          <span>Animation / Adventure</span>
+          <span>·</span>
+          <span>1h 48m</span>
+          <span>·</span>
+          <span>All Ages</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Zootopia 2"
+            data-subtitle="LASER 3D Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-starlight"
+                  data-time="10:30 AM"
+                  
+                >
+                  10:30 AM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-starlight"
+                  data-time="01:00 PM"
+                  
+                >
+                  01:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-starlight"
+                  data-time="03:45 PM"
+                  
+                >
+                  03:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-starlight"
+                  data-time="06:20 PM"
+                  
+                >
+                  06:20 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-starlight"
+                  data-time="08:45 PM"
+                  
+                >
+                  08:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-starlight"
+                  data-time="10:30 PM"
+                  
+                >
+                  10:30 PM
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/assets/aistudio/CineFlex_2459fae2.jpg"
+          data-crop-key="hero_cyber_odyssey"
+          alt="Avengers: Doomsday"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 9.6 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">IMAX Exclusive</span>
+          </div>
+          <div class="poster-format-tag">
+            IMAX 3D
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">4DX KINETIC</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn "
+          data-action="toggle-wishlist"
+          data-item-id="movie-cyber-odyssey"
+          aria-label="Toggle Wishlist for Avengers: Doomsday"
+          title="Add to Wishlist"
+        >
+          ♡
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Avengers: Doomsday">Avengers: Doomsday</h3>
+        <div class="movie-card-meta">
+          <span>Sci-Fi / Action</span>
+          <span>·</span>
+          <span>2h 54m</span>
+          <span>·</span>
+          <span>NC-16+</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Avengers: Doomsday"
+            data-subtitle="IMAX 3D Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-cyber-odyssey"
+                  data-time="01:30 PM"
+                  
+                >
+                  01:30 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-cyber-odyssey"
+                  data-time="04:15 PM"
+                  
+                >
+                  04:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn featured-slot"
+                  data-action="pick-showtime"
+                  data-movie-id="movie-cyber-odyssey"
+                  data-time="07:30 PM"
+                  
+                >
+                  07:30 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-cyber-odyssey"
+                  data-time="09:30 PM"
+                  
+                >
+                  09:30 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-cyber-odyssey"
+                  data-time="11:00 PM"
+                  
+                >
+                  11:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-cyber-odyssey"
+                  data-time="Sold Out"
+                  disabled
+                >
+                  Sold Out
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/src/assets/images/series_the_last_of_us_two_1796709623136.jpg"
+          data-crop-key="series_chrono"
+          alt="Mission: Impossible – The Final Reckoning"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 9.4 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">Dec 2026 Premiere</span>
+          </div>
+          <div class="poster-format-tag">
+            IMAX LASER
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">KHMER ATMOS</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn "
+          data-action="toggle-wishlist"
+          data-item-id="movie-angkor-empire"
+          aria-label="Toggle Wishlist for Mission: Impossible – The Final Reckoning"
+          title="Add to Wishlist"
+        >
+          ♡
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Mission: Impossible – The Final Reckoning">Mission: Impossible – The Final Reckoning</h3>
+        <div class="movie-card-meta">
+          <span>Action / Historical</span>
+          <span>·</span>
+          <span>2h 24m</span>
+          <span>·</span>
+          <span>PG-13</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Mission: Impossible – The Final Reckoning"
+            data-subtitle="IMAX LASER Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-angkor-empire"
+                  data-time="02:00 PM"
+                  
+                >
+                  02:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn featured-slot"
+                  data-action="pick-showtime"
+                  data-movie-id="movie-angkor-empire"
+                  data-time="06:00 PM"
+                  
+                >
+                  06:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-angkor-empire"
+                  data-time="09:00 PM"
+                  
+                >
+                  09:00 PM
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/assets/aistudio/CineFlex_2459fae2.jpg"
+          data-crop-key="series_singapore"
+          alt="Dune: Messiah (Part III)"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 8.9 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">Pre-Sale Open</span>
+          </div>
+          <div class="poster-format-tag">
+            4DX KINETIC
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">SCREENX</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn "
+          data-action="toggle-wishlist"
+          data-item-id="movie-velocity-apex"
+          aria-label="Toggle Wishlist for Dune: Messiah (Part III)"
+          title="Add to Wishlist"
+        >
+          ♡
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Dune: Messiah (Part III)">Dune: Messiah (Part III)</h3>
+        <div class="movie-card-meta">
+          <span>Action / Sport</span>
+          <span>·</span>
+          <span>2h 08m</span>
+          <span>·</span>
+          <span>PG-13</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Dune: Messiah (Part III)"
+            data-subtitle="4DX KINETIC Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-velocity-apex"
+                  data-time="04:00 PM"
+                  
+                >
+                  04:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-velocity-apex"
+                  data-time="07:15 PM"
+                  
+                >
+                  07:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-velocity-apex"
+                  data-time="10:00 PM"
+                  
+                >
+                  10:00 PM
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/src/assets/images/series_severance_two_1796709647062.jpg"
+          data-crop-key="series_shadow"
+          alt="Spider-Man: Brand New Day"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 8.7 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">Advance Tickets</span>
+          </div>
+          <div class="poster-format-tag">
+            VIP GOLD CLASS
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">DOLBY 7.1</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn "
+          data-action="toggle-wishlist"
+          data-item-id="movie-mekong-whisper"
+          aria-label="Toggle Wishlist for Spider-Man: Brand New Day"
+          title="Add to Wishlist"
+        >
+          ♡
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Spider-Man: Brand New Day">Spider-Man: Brand New Day</h3>
+        <div class="movie-card-meta">
+          <span>Horror / Mystery</span>
+          <span>·</span>
+          <span>1h 58m</span>
+          <span>·</span>
+          <span>R-18+</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Spider-Man: Brand New Day"
+            data-subtitle="VIP GOLD CLASS Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-mekong-whisper"
+                  data-time="05:30 PM"
+                  
+                >
+                  05:30 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-mekong-whisper"
+                  data-time="08:30 PM"
+                  
+                >
+                  08:30 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-mekong-whisper"
+                  data-time="11:15 PM"
+                  
+                >
+                  11:15 PM
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+              </div>
+      </section>
+
+      <!-- Ultra HD 4K Streaming Hub: Hot Digital Series & Episode Store -->
+      <section class="content-section" id="digital-hub-section">
+        <div class="section-header-bar">
+          <div>
+            <div class="section-kicker">ULTRA HD 4K STREAMING HUB</div>
+            <h2 class="section-title">Hot Digital Series &amp; Episode Store</h2>
+          </div>
+          <div class="section-header-controls">
+            <span style="font-size:0.78rem;color:var(--text-muted);">Stream on Apple TV, Google TV, Web &amp; Mobile App</span>
+            <button type="button" class="btn-secondary-dark" style="padding:7px 14px;font-size:0.78rem;" data-action="nav" data-view="digital">
+              Explore Full Digital Store →
+            </button>
+          </div>
+        </div>
+
+        <div class="series-grid-3">
+          
+    <article class="series-card">
+      <div class="series-thumb-wrap" data-action="open-series-detail" data-series-id="series-neon-frontier">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="series_neon_frontier"
+          alt="Stranger Things (Season 5)"
+          class="series-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="series-thumb-scrim"></div>
+        <div class="series-thumb-top">
+          <span class="series-tag-gold">TRENDING #1 DIGITAL SERIES</span>
+          <span class="series-tag-dark">4K UHD · DOLBY VISION · ATMOS 7.1</span>
+        </div>
+        <div class="series-thumb-bottom">
+          <div class="series-ep-kicker">SEASON 1 · 10 EPISODES · 2026</div>
+          <h3 class="series-card-title">Stranger Things (Season 5)</h3>
+        </div>
+      </div>
+
+      <div class="series-card-body">
+        <p class="series-card-desc">The epic final chapter of Netflix’s global phenomenon. In the fall of 1987, Hawkins is scarred by the opening of the Rifts, and Eleven, Mike, Dustin, Lucas, Will, and Hopper unite for one final stand against Vecna and the Upside Down.</p>
+
+        <div class="series-card-footer">
+          <div class="series-price-block">
+            <div>Episode / Pass</div>
+            <div>
+              <span class="series-price-val">$1.49</span>
+              <span class="series-price-vip">
+                (Free for Diamond VIP)
+              </span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button
+              type="button"
+              class="utility-btn"
+              data-action="toggle-wishlist"
+              data-item-id="series-neon-frontier"
+              title="Toggle Wishlist"
+            >
+              ♡
+            </button>
+            <button
+              type="button"
+              class="btn-primary-gold"
+              style="padding:8px 14px;font-size:0.78rem;"
+              data-action="open-series-detail"
+              data-series-id="series-neon-frontier"
+            >
+              Explore Episodes
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+    <article class="series-card">
+      <div class="series-thumb-wrap" data-action="open-series-detail" data-series-id="series-chrono-collapse">
+        <img
+          src="/src/assets/images/series_the_last_of_us_two_1796709623136.jpg"
+          data-crop-key="series_chrono"
+          alt="The Last of Us (Season 2)"
+          class="series-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="series-thumb-scrim"></div>
+        <div class="series-thumb-top">
+          <span class="series-tag-gold">NEW EPISODE WEEKLY</span>
+          <span class="series-tag-dark">4K · HDR · Atmos</span>
+        </div>
+        <div class="series-thumb-bottom">
+          <div class="series-ep-kicker">SEASON 2 · EPISODE 08 · 2026</div>
+          <h3 class="series-card-title">The Last of Us (Season 2)</h3>
+        </div>
+      </div>
+
+      <div class="series-card-body">
+        <p class="series-card-desc">Five years after their perilous journey across the post-pandemic United States, Joel (Pedro Pascal) and Ellie (Bella Ramsey) are drawn into a grueling conflict in overgrown Seattle in HBO’s acclaimed 4K HDR drama.</p>
+
+        <div class="series-card-footer">
+          <div class="series-price-block">
+            <div>Individual Episode</div>
+            <div>
+              <span class="series-price-val">$0.99</span>
+              <span class="series-price-vip">
+                (Free for Diamond VIP)
+              </span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button
+              type="button"
+              class="utility-btn"
+              data-action="toggle-wishlist"
+              data-item-id="series-chrono-collapse"
+              title="Toggle Wishlist"
+            >
+              ♡
+            </button>
+            <button
+              type="button"
+              class="btn-primary-gold"
+              style="padding:8px 14px;font-size:0.78rem;"
+              data-action="open-series-detail"
+              data-series-id="series-chrono-collapse"
+            >
+              Rent Ep. 8
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+    <article class="series-card">
+      <div class="series-thumb-wrap" data-action="open-series-detail" data-series-id="series-shadow-syndicate">
+        <img
+          src="/src/assets/images/series_severance_two_1796709647062.jpg"
+          data-crop-key="series_shadow"
+          alt="Severance (Season 2)"
+          class="series-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="series-thumb-scrim"></div>
+        <div class="series-thumb-top">
+          <span class="series-tag-gold">FULL SEASON DROPPED</span>
+          <span class="series-tag-dark">Dolby Vision</span>
+        </div>
+        <div class="series-thumb-bottom">
+          <div class="series-ep-kicker">SEASON 1 · 10 EPISODES · 2025</div>
+          <h3 class="series-card-title">Severance (Season 2)</h3>
+        </div>
+      </div>
+
+      <div class="series-card-body">
+        <p class="series-card-desc">Mark Scout (Adam Scott) and the Macrodata Refinement team return to Lumon Industries’ severed floor to uncover the chilling truth behind Cold Harbor in Apple TV+’s record-breaking psychological thriller.</p>
+
+        <div class="series-card-footer">
+          <div class="series-price-block">
+            <div>Full Season Pass</div>
+            <div>
+              <span class="series-price-val">$12.99</span>
+              <span class="series-price-vip">
+                (Free for Diamond VIP)
+              </span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button
+              type="button"
+              class="utility-btn"
+              data-action="toggle-wishlist"
+              data-item-id="series-shadow-syndicate"
+              title="Toggle Wishlist"
+            >
+              ♥
+            </button>
+            <button
+              type="button"
+              class="btn-primary-gold"
+              style="padding:8px 14px;font-size:0.78rem;"
+              data-action="open-series-detail"
+              data-series-id="series-shadow-syndicate"
+            >
+              Season Pass
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+    <article class="series-card">
+      <div class="series-thumb-wrap" data-action="open-series-detail" data-series-id="series-singapore-circuit">
+        <img
+          src="/assets/aistudio/CineFlex_2459fae2.jpg"
+          data-crop-key="series_singapore"
+          alt="Squid Game (Season 3)"
+          class="series-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="series-thumb-scrim"></div>
+        <div class="series-thumb-top">
+          <span class="series-tag-gold">IMAX ENHANCED</span>
+          <span class="series-tag-dark">4K 60FPS · Atmos</span>
+        </div>
+        <div class="series-thumb-bottom">
+          <div class="series-ep-kicker">SEASON 3 · EPISODE 04 · 2026</div>
+          <h3 class="series-card-title">Squid Game (Season 3)</h3>
+        </div>
+      </div>
+
+      <div class="series-card-body">
+        <p class="series-card-desc">Player 456 Seong Gi-hun confronts the Front Man in the high-stakes conclusion to the global survival thriller phenomenon, mastered in 4K UHD and Dolby Atmos.</p>
+
+        <div class="series-card-footer">
+          <div class="series-price-block">
+            <div>4K Streaming</div>
+            <div>
+              <span class="series-price-val">$1.49</span>
+              <span class="series-price-vip">
+                (Free for Diamond VIP)
+              </span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button
+              type="button"
+              class="utility-btn"
+              data-action="toggle-wishlist"
+              data-item-id="series-singapore-circuit"
+              title="Toggle Wishlist"
+            >
+              ♡
+            </button>
+            <button
+              type="button"
+              class="btn-primary-gold"
+              style="padding:8px 14px;font-size:0.78rem;"
+              data-action="open-series-detail"
+              data-series-id="series-singapore-circuit"
+            >
+              Rent Ep. 4
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+    <article class="series-card">
+      <div class="series-thumb-wrap" data-action="open-series-detail" data-series-id="vod-movie-cyber-cut">
+        <img
+          src="/assets/aistudio/CineFlex_2459fae2.jpg"
+          data-crop-key="hero_cyber_odyssey"
+          alt="Avengers: Doomsday — IMAX Enhanced"
+          class="series-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="series-thumb-scrim"></div>
+        <div class="series-thumb-top">
+          <span class="series-tag-gold">PREMIER HOME RELEASE</span>
+          <span class="series-tag-dark">4K HDR10+ · IMAX RATIO</span>
+        </div>
+        <div class="series-thumb-bottom">
+          <div class="series-ep-kicker">FEATURE FILM · 2H 52M · 2026</div>
+          <h3 class="series-card-title">Avengers: Doomsday — IMAX Enhanced</h3>
+        </div>
+      </div>
+
+      <div class="series-card-body">
+        <p class="series-card-desc">Own the extended home cinema master of Avengers: Doomsday featuring 14 minutes of additional world-building and director commentary.</p>
+
+        <div class="series-card-footer">
+          <div class="series-price-block">
+            <div>4K Digital Movie</div>
+            <div>
+              <span class="series-price-val">$3.99</span>
+              <span class="series-price-vip">
+                (Free for Diamond VIP)
+              </span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button
+              type="button"
+              class="utility-btn"
+              data-action="toggle-wishlist"
+              data-item-id="vod-movie-cyber-cut"
+              title="Toggle Wishlist"
+            >
+              ♡
+            </button>
+            <button
+              type="button"
+              class="btn-primary-gold"
+              style="padding:8px 14px;font-size:0.78rem;"
+              data-action="open-series-detail"
+              data-series-id="vod-movie-cyber-cut"
+            >
+              Buy 4K Master
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+    <article class="series-card">
+      <div class="series-thumb-wrap" data-action="open-series-detail" data-series-id="vod-movie-khmer-blade">
+        <img
+          src="/src/assets/images/poster_avatar_fire_ash_1796709969335.jpg"
+          data-crop-key="poster_dune"
+          alt="Daredevil: Born Again (Season 1)"
+          class="series-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="series-thumb-scrim"></div>
+        <div class="series-thumb-top">
+          <span class="series-tag-gold">LOCAL BOX OFFICE HIT</span>
+          <span class="series-tag-dark">4K UHD · KHMER MASTER</span>
+        </div>
+        <div class="series-thumb-bottom">
+          <div class="series-ep-kicker">FEATURE FILM · 2H 15M · 2025</div>
+          <h3 class="series-card-title">Daredevil: Born Again (Season 1)</h3>
+        </div>
+      </div>
+
+      <div class="series-card-body">
+        <p class="series-card-desc">A royal blacksmith forges a legendary Damascus blade to defend the ancient capital from invading warlords in this martial-arts epic.</p>
+
+        <div class="series-card-footer">
+          <div class="series-price-block">
+            <div>Digital Ownership</div>
+            <div>
+              <span class="series-price-val">$2.99</span>
+              <span class="series-price-vip">
+                (Free for Diamond VIP)
+              </span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button
+              type="button"
+              class="utility-btn"
+              data-action="toggle-wishlist"
+              data-item-id="vod-movie-khmer-blade"
+              title="Toggle Wishlist"
+            >
+              ♡
+            </button>
+            <button
+              type="button"
+              class="btn-primary-gold"
+              style="padding:8px 14px;font-size:0.78rem;"
+              data-action="open-series-detail"
+              data-series-id="vod-movie-khmer-blade"
+            >
+              Buy Movie
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+        </div>
+      </section>
+
+      <!-- CineFlex Club Privileges (Pro, Gold, Diamond VIP) -->
+      
+    <section class="club-section-wrap" aria-label="CineFlex Club Privileges">
+      <div class="club-header-center">
+        <div class="section-kicker">❖ CINEFLEX CLUB PRIVILEGES</div>
+        <h2 class="section-title" style="margin-bottom:8px;">Unrivaled Perks in Theaters and at Home</h2>
+        <p style="font-size:0.86rem;color:var(--text-muted);">
+          One singular account for private screening room access, premiere ticket reservations, automatic 10%–30% tier discounts, free snacks, and digital streaming master files.
+        </p>
+      </div>
+
+      <div class="tiers-grid-3">
+        
+              <div class="tier-card  ">
+                <div>
+                  <div class="tier-top-bar">
+                    <span class="tier-name-label">
+                      PRO MEMBER
+                      
+                    </span>
+                    <span style="color:var(--accent-gold);font-size:0.95rem;">
+                      ◈
+                    </span>
+                  </div>
+
+                  <div class="tier-price-row">
+                    <span class="tier-price-big">$4.99</span>
+                    <span class="tier-price-period">/ month</span>
+                  </div>
+
+                  <p class="tier-tagline">Ideal for frequent moviegoers wanting early theater booking &amp; 10% VOD rental discounts.</p>
+
+                  <ul class="tier-perk-list">
+                    
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>10% Off all Regular &amp; 2D Cinema Tickets &amp; Digital Store purchases</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>48h Early Access to Advance Ticket Sales</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>$0.50 Discount on each Digital VOD Episode</span>
+                          </li>
+                        
+                          <li class="tier-perk-item perk-muted">
+                            <span class="perk-check">✕</span>
+                            <span>Free F&amp;B Popcorn Perks (Excluded)</span>
+                          </li>
+                        
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  class="btn-tier-select "
+                  data-action="select-membership-tier"
+                  data-tier="pro"
+                >
+                  JOIN PRO TIER
+                </button>
+              </div>
+            
+              <div class="tier-card tier-gold-card ">
+                <div>
+                  <div class="tier-top-bar">
+                    <span class="tier-name-label">
+                      GOLD TIER
+                      
+                    </span>
+                    <span style="color:var(--accent-gold);font-size:0.95rem;">
+                      ★
+                    </span>
+                  </div>
+
+                  <div class="tier-price-row">
+                    <span class="tier-price-big">$12.99</span>
+                    <span class="tier-price-period">/ month</span>
+                  </div>
+
+                  <p class="tier-tagline">Premium experience tier for cinephiles craving IMAX perks, free snacks above $8.99 &amp; digital bundles.</p>
+
+                  <ul class="tier-perk-list">
+                    
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>20% Off Movie &amp; Series Purchases + IMAX/4DX Tickets</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>Free Snacks (up to $4.99) on purchases above $8.99</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>1 Free Digital Movie or Series (Online) + 5 Episode Vouchers/mo</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>Exclusive Invite to Midnight Premieres</span>
+                          </li>
+                        
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  class="btn-tier-select gold-cta"
+                  data-action="select-membership-tier"
+                  data-tier="gold"
+                >
+                  UPGRADE TO GOLD
+                </button>
+              </div>
+            
+              <div class="tier-card tier-diamond-card active-user-tier">
+                <div>
+                  <div class="tier-top-bar">
+                    <span class="tier-name-label">
+                      DIAMOND VIP
+                       (SELECTED)
+                    </span>
+                    <span style="color:var(--accent-gold);font-size:0.95rem;">
+                      ❖
+                    </span>
+                  </div>
+
+                  <div class="tier-price-row">
+                    <span class="tier-price-big">$24.99</span>
+                    <span class="tier-price-period">/ month</span>
+                  </div>
+
+                  <p class="tier-tagline">The apex tier. Unlimited digital episode streaming, private VIP lounge access, and maximum theatrical savings.</p>
+
+                  <ul class="tier-perk-list">
+                    
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>25%–30% Flat Discount across all Cinema Formats &amp; VIP Lounges</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>100% Free Digital Episodes &amp; 3 Free Online Series/Movie Passes</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>1 Free Theater Movie Pass + Free Snack (up to $4.99) on every booking</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>VIP Valet Parking + Zero Booking Fees &amp; Instant Cancellations</span>
+                          </li>
+                        
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  class="btn-tier-select gold-cta"
+                  data-action="select-membership-tier"
+                  data-tier="diamond"
+                >
+                  ✓ ACTIVE DIAMOND VIP PLAN
+                </button>
+              </div>
+            
+      </div>
+    </section>
+  
+    </main>
+  
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- 3. View 2: Digital Store & Series Episode Selector             -->
+        <!-- ============================================================== -->
+        <div id="html-view-digital" data-view-section="digital" hidden>
+          
+    <main class="container">
+      <!-- Breadcrumb & Catalog Switcher -->
+      <div class="breadcrumb-bar">
+        <div>
+          <button type="button" style="color:var(--text-muted);" data-action="nav" data-view="home">Digital Store</button>
+          <span> / </span>
+          <span>Sci-Fi &amp; Cyberpunk</span>
+          <span> / </span>
+          <strong style="color:var(--text-primary);">Stranger Things (Season 5)</strong>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <span style="font-size:0.74rem;font-weight:700;color:var(--accent-gold);">★ TRENDING #1 DIGITAL SERIES</span>
+          <span style="color:var(--text-dim);">·</span>
+          <span style="font-size:0.74rem;font-weight:700;color:var(--text-secondary);">OFFICIAL 4K MASTER</span>
+        </div>
+      </div>
+
+      <!-- Watch-at-Home Search, Genre, Year & Title Switcher Bar -->
+      <div class="booking-filter-panel" style="margin-top:0;margin-bottom:22px;padding:14px 18px;">
+        <div class="filter-top-row">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="format-group-title">SELECT TITLE:</span>
+            
+                  <button
+                    type="button"
+                    class="format-tab active"
+                    data-action="open-series-detail"
+                    data-series-id="series-neon-frontier"
+                  >
+                    Stranger Things (Season 5) (2026)
+                  </button>
+                
+                  <button
+                    type="button"
+                    class="format-tab "
+                    data-action="open-series-detail"
+                    data-series-id="series-chrono-collapse"
+                  >
+                    The Last of Us (Season 2) (2026)
+                  </button>
+                
+                  <button
+                    type="button"
+                    class="format-tab "
+                    data-action="open-series-detail"
+                    data-series-id="series-shadow-syndicate"
+                  >
+                    Severance (Season 2) (2025)
+                  </button>
+                
+                  <button
+                    type="button"
+                    class="format-tab "
+                    data-action="open-series-detail"
+                    data-series-id="series-singapore-circuit"
+                  >
+                    Squid Game (Season 3) (2026)
+                  </button>
+                
+                  <button
+                    type="button"
+                    class="format-tab "
+                    data-action="open-series-detail"
+                    data-series-id="vod-movie-cyber-cut"
+                  >
+                    Avengers: Doomsday — IMAX Enhanced (2026)
+                  </button>
+                
+                  <button
+                    type="button"
+                    class="format-tab "
+                    data-action="open-series-detail"
+                    data-series-id="vod-movie-khmer-blade"
+                  >
+                    Daredevil: Born Again (Season 1) (2025)
+                  </button>
+                
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <select class="filter-select-mini" id="vod-type-filter" aria-label="Filter Digital Store by Type">
+              <option value="all" selected>All Types</option>
+              <option value="series" >TV Series</option>
+              <option value="movie" >Feature Movies</option>
+            </select>
+            <select class="filter-select-mini" id="vod-genre-filter" aria-label="Filter Digital Store by Genre">
+              <option value="all" selected>All Genres</option>
+              <option value="Sci-Fi" >Sci-Fi &amp; Cyberpunk</option>
+              <option value="Action" >Action &amp; Thriller</option>
+            </select>
+            <select class="filter-select-mini" id="vod-year-filter" aria-label="Filter Digital Store by Year">
+              <option value="all" selected>All Years</option>
+              <option value="2026" >2026</option>
+              <option value="2025" >2025</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Split: Left Video Trailer Stage + Series Info | Right Contiguous Purchase Sidebar -->
+      <section class="series-detail-top-grid">
+        <div class="series-player-card">
+          <div class="video-stage-wrap">
+            <img
+              src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+              data-crop-key="series_neon_frontier"
+              alt="Stranger Things (Season 5)"
+              class="video-stage-img"
+              referrerPolicy="no-referrer"
+            />
+            <div class="video-stage-overlay">
+              <div class="video-specs-row">
+                <span class="video-spec-gold">10 EPISODES AVAILABLE</span>
+                <span>·</span>
+                <span>4K UHD</span>
+                <span>·</span>
+                <span>DOLBY VISION</span>
+                <span>·</span>
+                <span>ATMOS 7.1</span>
+              </div>
+
+              <button
+                type="button"
+                class="btn-watch-trailer-center"
+                data-action="play-trailer"
+                data-title="Stranger Things (Season 5)"
+                data-subtitle="Official 4K UHD Series Trailer Preview (2m 14s)"
+              >
+                <span>▶</span>
+                <span>WATCH OFFICIAL TRAILER</span>
+              </button>
+
+              <div class="video-bottom-bar">
+                <span>🔊 Trailer Preview (2m 14s)</span>
+                <span class="tabular-nums">Audio: EN / KH / FR · Subtitles: CC</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="series-info-pane">
+            <div class="series-title-row">
+              <h1 class="series-main-title">Stranger Things (Season 5)</h1>
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span style="font-size:0.86rem;color:var(--accent-gold);font-weight:700;">
+                  ★ 4.9 <span style="color:var(--text-muted);font-weight:400;">(14.2k ratings)</span>
+                </span>
+                <button
+                  type="button"
+                  class="utility-btn"
+                  data-action="toggle-wishlist"
+                  data-item-id="series-neon-frontier"
+                >
+                  ♡ Add Wishlist
+                </button>
+              </div>
+            </div>
+
+            <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.6;margin-bottom:14px;">
+              The epic final chapter of Netflix’s global phenomenon. In the fall of 1987, Hawkins is scarred by the opening of the Rifts, and Eleven, Mike, Dustin, Lucas, Will, and Hopper unite for one final stand against Vecna and the Upside Down.
+            </p>
+
+            <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:0.78rem;color:var(--text-muted);">
+              <span><strong style="color:var(--text-primary);">Creator:</strong> The Duffer Brothers</span>
+              <span>·</span>
+              <span><strong style="color:var(--text-primary);">Cast:</strong> Millie Bobby Brown, Finn Wolfhard, Noah Schnapp, David Harbour</span>
+              <span>·</span>
+              <span><strong style="color:var(--text-primary);">Language:</strong> English (Master), Khmer Dub &amp; Sub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Contiguous Purchase Module -->
+        <aside class="series-Purchase-sidebar" aria-label="Series Purchase Options">
+          <!-- VIP Privilege Box -->
+          <div class="vip-privilege-box">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+              <span style="font-size:0.68rem;font-weight:800;color:var(--accent-diamond);letter-spacing:0.04em;">
+                ❖ DIAMOND VIP PRIVILEGE ACTIVE
+              </span>
+              <span style="font-size:0.68rem;font-weight:700;color:var(--status-success);">
+                100% Digital Pass
+              </span>
+            </div>
+            <div style="font-family:var(--font-display);font-size:1.05rem;font-weight:700;margin-bottom:4px;">
+              Alexander V. • Tier Diamond VIP
+            </div>
+            <p style="font-size:0.75rem;color:var(--text-secondary);line-height:1.45;">
+              As an authenticated Diamond VIP, you possess unlimited instantaneous streaming clearance to all 10 episodes and UHD 4K downloads at zero additional fee.
+            </p>
+          </div>
+
+          <!-- Full Season Pass Option -->
+          <div class="purchase-option-box featured-pass">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;">
+              <strong style="font-family:var(--font-display);font-size:1.02rem;">Full Season Pass (10 Episodes)</strong>
+              <span style="font-size:0.65rem;font-weight:800;color:var(--accent-gold);">BEST VALUE • LIFETIME ACCESS</span>
+            </div>
+            <p style="font-size:0.74rem;color:var(--text-muted);">
+              Includes all episodes, exclusive director's commentary, &amp; 4K HDR offline downloads.
+            </p>
+
+            <div class="pass-price-row">
+              <div>
+                <div style="display:flex;align-items:baseline;gap:8px;">
+                  <span class="tabular-nums" style="font-size:1.45rem;font-weight:800;color:var(--text-primary);">
+                    $0.00
+                  </span>
+                  <span class="tabular-nums" style="font-size:0.78rem;color:var(--text-dim);text-decoration:line-through;">
+                    $24.90
+                  </span>
+                  <span style="font-size:0.7rem;font-weight:700;color:var(--status-success);">40% OFF</span>
+                </div>
+                <div style="font-size:0.7rem;color:var(--accent-gold);margin-top:2px;">
+                  Gold: $11.99 | Diamond: $0.00 (3 Free Online Perks Left)
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="btn-primary-gold"
+                style="padding:10px 16px;font-size:0.78rem;"
+                data-action="unlock-full-season"
+                data-series-id="series-neon-frontier"
+              >
+                ⚡ INSTANT UNLOCK
+              </button>
+            </div>
+
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid var(--border-subtle);text-align:center;font-size:0.7rem;color:var(--text-muted);">
+              <span>∞ Keep Forever</span>
+              <span>▢ Watch 4 Screens</span>
+              <span>4K True 4K UHD</span>
+            </div>
+          </div>
+
+          <!-- 30-Day Stream Rental -->
+          <div class="purchase-option-box" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <div>
+              <strong style="font-size:0.92rem;display:block;">30-Day Stream Rental <span style="font-size:0.68rem;color:var(--text-muted);">VOD</span></strong>
+              <span style="font-size:0.73rem;color:var(--text-muted);">Stream uninterrupted on any web or mobile device for 30 days.</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+              <span class="tabular-nums" style="font-size:1.1rem;font-weight:800;">$7.99</span>
+              <button
+                type="button"
+                class="btn-secondary-dark"
+                style="padding:8px 12px;font-size:0.74rem;color:var(--accent-gold);border-color:var(--border-gold);"
+                data-action="rent-series-30d"
+                data-series-id="series-neon-frontier"
+              >
+                RENT PASS
+              </button>
+            </div>
+          </div>
+
+          <!-- Special IMAX Event Bridge -->
+          <div class="imax-event-callout">
+            <div style="font-size:0.68rem;font-weight:800;color:var(--accent-gold);margin-bottom:4px;">
+              ★ SPECIAL IMAX EVENT · This Friday
+            </div>
+            <div style="font-weight:700;font-size:0.9rem;margin-bottom:4px;">
+              Experience Season Finale on the Giant Screen
+            </div>
+            <p style="font-size:0.74rem;color:var(--text-secondary);margin-bottom:12px;">
+              Exclusive 70mm IMAX Presentation at Legend Eden Garden with cast Q&amp;A.
+            </p>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+              <button
+                type="button"
+                class="btn-primary-gold"
+                style="padding:8px 14px;font-size:0.74rem;"
+                data-action="book-movie-hero"
+                data-movie-id="movie-cyber-odyssey"
+              >
+                RESERVE IMAX SEAT ($9.50)
+              </button>
+              <span style="font-size:0.7rem;color:var(--text-muted);">Diamond: 25% discount applied at seat select</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Season Tabs & Offline DRM Mode Bar -->
+      <div class="season-tabs-bar">
+        <div class="format-tabs-group">
+          <button
+            type="button"
+            class="format-tab active"
+            data-action="set-season-tab"
+            data-tab="s1"
+          >
+            SEASON 1 (10 EPISODES)
+          </button>
+          <button
+            type="button"
+            class="format-tab "
+            data-action="set-season-tab"
+            data-tab="s2"
+          >
+            SEASON 2 (DEC 2026) 🔒
+          </button>
+          <button
+            type="button"
+            class="format-tab "
+            data-action="set-season-tab"
+            data-tab="bts"
+          >
+            BEHIND THE SCENES (3)
+          </button>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:12px;">
+          <span style="font-size:0.74rem;color:var(--text-muted);">Offline DRM Mode:</span>
+          <button
+            type="button"
+            class="utility-btn"
+            data-action="download-all-episodes"
+            data-series-id="series-neon-frontier"
+          >
+            <span>⬇ DOWNLOAD ALL ACTIVE (4.8 GB)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Episodes Grid -->
+      <section class="episodes-grid-4" aria-label="Episodes List">
+        
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_01"
+          alt="Chapter One: The Crawl"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag flag-gold">
+          IN MY LIBRARY
+        </span>
+        <span class="episode-duration-tag">58m 12s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 01</span>
+          <span style="color:var(--text-muted);font-weight:500;">Subtitles: EN, KH</span>
+        </div>
+
+        <h3 class="episode-title">Chapter One: The Crawl</h3>
+        <p class="episode-desc">With Hawkins under military quarantine, the party coordinates covert supply runs into the Upside Down while searching for Vecna.</p>
+
+        <div class="episode-footer">
+          <div>
+            <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;color:var(--accent-gold);">$0.00</span>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-primary-gold"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="play-episode"
+                  data-series-id="series-neon-frontier"
+                  data-episode-id="nf-ep-01"
+                >
+                  ▶ PLAY NOW
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_02"
+          alt="Chapter Two: The Vanishing of..."
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag ">
+          EPISODE 02
+        </span>
+        <span class="episode-duration-tag">52m 40s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 02</span>
+          <span style="color:var(--text-muted);font-weight:500;">4K UHD · 5.1</span>
+        </div>
+
+        <h3 class="episode-title">Chapter Two: The Vanishing of...</h3>
+        <p class="episode-desc">A chilling disappearance inside the quarantined perimeter forces Hopper and Joyce to reopen the old Hawkins Lab files.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.49</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-secondary-dark"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-02"
+                >
+                  + BUY ($1.49)
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card selected-in-cart">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_03"
+          alt="Chapter Three: The Turnbow Trap"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag flag-gold">
+          SELECTED IN CART
+        </span>
+        <span class="episode-duration-tag">55m 05s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 03</span>
+          <span style="color:var(--text-muted);font-weight:500;">Dolby 7.1</span>
+        </div>
+
+        <h3 class="episode-title">Chapter Three: The Turnbow Trap</h3>
+        <p class="episode-desc">Dustin, Steve, and Nancy set an elaborate electromagnetic trap at Turnbow Estates as the Hive Mind closes in.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.49</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-primary-gold"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-03"
+                >
+                  ✓ ADDED
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card selected-in-cart">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_04"
+          alt="Chapter Four: Sorcerer"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag flag-gold">
+          SELECTED IN CART
+        </span>
+        <span class="episode-duration-tag">50m 18s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 04</span>
+          <span style="color:var(--text-muted);font-weight:500;">4K HDR</span>
+        </div>
+
+        <h3 class="episode-title">Chapter Four: Sorcerer</h3>
+        <p class="episode-desc">Will’s connection to the Shadow Monster intensifies as Eleven unlocks a dormant telekinetic memory from 1979.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.49</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-primary-gold"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-04"
+                >
+                  ✓ ADDED
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_05"
+          alt="Chapter Five: Shock Jock"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag flag-gold">
+          NEW RELEASE
+        </span>
+        <span class="episode-duration-tag">61m 45s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 05</span>
+          <span style="color:var(--text-muted);font-weight:500;">Priority Access</span>
+        </div>
+
+        <h3 class="episode-title">Chapter Five: Shock Jock</h3>
+        <p class="episode-desc">Using the WSQK radio tower, the crew broadcasts a high-frequency signal across Hawkins to disrupt the rift gates.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.99</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-secondary-dark"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-05"
+                >
+                  + BUY ($1.99)
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_06"
+          alt="Chapter Six: Escape from Camazotz"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag ">
+          EPISODE 06
+        </span>
+        <span class="episode-duration-tag">49m 10s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 06</span>
+          <span style="color:var(--text-muted);font-weight:500;">4K UHD</span>
+        </div>
+
+        <h3 class="episode-title">Chapter Six: Escape from Camazotz</h3>
+        <p class="episode-desc">Trapped inside Vecna’s psychic mindscape, Max and Lucas race against time to find a portal back to reality.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.49</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-secondary-dark"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-06"
+                >
+                  + BUY ($1.49)
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_07"
+          alt="Chapter Seven: The Bridge"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag ">
+          EPISODE 07
+        </span>
+        <span class="episode-duration-tag">54m 30s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 07</span>
+          <span style="color:var(--text-muted);font-weight:500;">Dolby Vision</span>
+        </div>
+
+        <h3 class="episode-title">Chapter Seven: The Bridge</h3>
+        <p class="episode-desc">The barrier between dimensions begins to collapse as the military and the Hawkins party converge at the central rift.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.49</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-secondary-dark"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-07"
+                >
+                  + BUY ($1.49)
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+          data-crop-key="ep_08"
+          alt="Chapter Eight: The Rightside Up"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag ">
+          EPISODE 08
+        </span>
+        <span class="episode-duration-tag">57m 22s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 08</span>
+          <span style="color:var(--text-muted);font-weight:500;">Season Climax Pt. 1</span>
+        </div>
+
+        <h3 class="episode-title">Chapter Eight: The Rightside Up</h3>
+        <p class="episode-desc">Feature-length series finale: Eleven and her friends make their ultimate stand to seal the Upside Down forever.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.49</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-secondary-dark"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-08"
+                >
+                  + BUY ($1.49)
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_the_last_of_us_two_1796709623136.jpg"
+          data-crop-key="ep_09"
+          alt="Bonus Featurette: Inside Hawkins 1987"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag ">
+          EPISODE 09
+        </span>
+        <span class="episode-duration-tag">59m 04s</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 09</span>
+          <span style="color:var(--text-muted);font-weight:500;">4K UHD · Atmos</span>
+        </div>
+
+        <h3 class="episode-title">Bonus Featurette: Inside Hawkins 1987</h3>
+        <p class="episode-desc">Aboard the orbital ring, Lyra unlocks the final encryption key linking her past to the architect of the grid.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.49</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-secondary-dark"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-09"
+                >
+                  + BUY ($1.49)
+                </button>
+        </div>
+      </div>
+    </article>
+  
+    <article class="episode-card ">
+      <div class="episode-thumb-wrap">
+        <img
+          src="/src/assets/images/series_severance_two_1796709647062.jpg"
+          data-crop-key="ep_10"
+          alt="Behind the Scenes: The Duffer Brothers Finale Table Read"
+          class="episode-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <span class="episode-status-flag flag-gold">
+          SEASON FINALE
+        </span>
+        <span class="episode-duration-tag">1h 12m</span>
+      </div>
+
+      <div class="episode-body">
+        <div class="episode-num-line">
+          <span>EPISODE 10</span>
+          <span style="color:var(--text-muted);font-weight:500;">IMAX Mastered</span>
+        </div>
+
+        <h3 class="episode-title">Behind the Scenes: The Duffer Brothers Finale Table Read</h3>
+        <p class="episode-desc">Feature-length season finale: The fate of two billion connected minds hangs on a single override command.</p>
+
+        <div class="episode-footer">
+          <div>
+            <div>
+                    <span class="tabular-nums" style="font-size:0.95rem;font-weight:800;">$1.99</span>
+                    <span style="display:block;font-size:0.65rem;color:var(--accent-diamond);">
+                      Free for Diamond
+                    </span>
+                  </div>
+          </div>
+
+          <button
+                  type="button"
+                  class="btn-secondary-dark"
+                  style="padding:6px 12px;font-size:0.74rem;"
+                  data-action="toggle-episode-cart"
+                  data-episode-id="nf-ep-10"
+                >
+                  + BUY ($1.99)
+                </button>
+        </div>
+      </div>
+    </article>
+  
+      </section>
+
+      <!-- VIP Pass Subscription Perks Comparison (Matches bottom of Screen 2 Mockup) -->
+      <section class="club-section-wrap" style="margin-top:42px;padding:32px 28px;">
+        <div class="club-header-center" style="margin-bottom:24px;">
+          <div class="section-kicker">VIP PASS SUBSCRIPTION PERKS</div>
+          <h2 class="section-title">Unlock Unlimited Streaming &amp; Cinema Discounts</h2>
+          <p style="font-size:0.82rem;color:var(--text-muted);">
+            Elevate your CineFlex journey across both personal on-demand streaming and luxury physical cinema halls.
+          </p>
+        </div>
+
+        <div class="tiers-grid-3">
+          
+                <div class="tier-card  ">
+                  <div>
+                    <div class="tier-top-bar">
+                      <span class="tier-name-label">PRO MEMBER</span>
+                      <span style="font-size:0.68rem;font-weight:700;color:var(--accent-gold);">
+                        TIER 1
+                      </span>
+                    </div>
+                    <div class="tier-price-row">
+                      <span class="tier-price-big">$4.99</span>
+                      <span class="tier-price-period">/month</span>
+                    </div>
+                    <p class="tier-tagline">Ideal for frequent moviegoers wanting early theater booking &amp; 10% VOD rental discounts.</p>
+                    <ul class="tier-perk-list">
+                      
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>10% Off all Regular &amp; 2D Cinema Tickets &amp; Digital Store purchases</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>48h Early Access to Advance Ticket Sales</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>$0.50 Discount on each Digital VOD Episode</span>
+                            </li>
+                          
+                            <li class="tier-perk-item perk-muted">
+                              <span class="perk-check">✕</span>
+                              <span>Free F&amp;B Popcorn Perks (Excluded)</span>
+                            </li>
+                          
+                    </ul>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn-tier-select "
+                    data-action="select-membership-tier"
+                    data-tier="pro"
+                  >
+                    SELECT PRO MEMBER
+                  </button>
+                </div>
+              
+                <div class="tier-card  ">
+                  <div>
+                    <div class="tier-top-bar">
+                      <span class="tier-name-label">GOLD TIER</span>
+                      <span style="font-size:0.68rem;font-weight:700;color:var(--accent-gold);">
+                        POPULAR
+                      </span>
+                    </div>
+                    <div class="tier-price-row">
+                      <span class="tier-price-big">$9.99</span>
+                      <span class="tier-price-period">/month</span>
+                    </div>
+                    <p class="tier-tagline">Premium experience tier for cinephiles craving IMAX perks, free snacks above $8.99 &amp; digital bundles.</p>
+                    <ul class="tier-perk-list">
+                      
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>20% Off Movie &amp; Series Purchases + IMAX/4DX Tickets</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>Free Snacks (up to $4.99) on purchases above $8.99</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>1 Free Digital Movie or Series (Online) + 5 Episode Vouchers/mo</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>Exclusive Invite to Midnight Premieres</span>
+                            </li>
+                          
+                    </ul>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn-tier-select gold-cta"
+                    data-action="select-membership-tier"
+                    data-tier="gold"
+                  >
+                    SELECT GOLD TIER
+                  </button>
+                </div>
+              
+                <div class="tier-card tier-diamond-card active-user-tier">
+                  <div>
+                    <div class="tier-top-bar">
+                      <span class="tier-name-label">DIAMOND VIP</span>
+                      <span style="font-size:0.68rem;font-weight:700;color:var(--accent-gold);">
+                        CURRENT PLAN
+                      </span>
+                    </div>
+                    <div class="tier-price-row">
+                      <span class="tier-price-big">$19.99</span>
+                      <span class="tier-price-period">/month</span>
+                    </div>
+                    <p class="tier-tagline">The apex tier. Unlimited digital episode streaming, private VIP lounge access, and maximum theatrical savings.</p>
+                    <ul class="tier-perk-list">
+                      
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>25%–30% Flat Discount across all Cinema Formats &amp; VIP Lounges</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>100% Free Digital Episodes &amp; 3 Free Online Series/Movie Passes</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>1 Free Theater Movie Pass + Free Snack (up to $4.99) on every booking</span>
+                            </li>
+                          
+                            <li class="tier-perk-item ">
+                              <span class="perk-check">✓</span>
+                              <span>VIP Valet Parking + Zero Booking Fees &amp; Instant Cancellations</span>
+                            </li>
+                          
+                    </ul>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn-tier-select gold-cta"
+                    data-action="select-membership-tier"
+                    data-tier="diamond"
+                  >
+                    ✓ YOUR ACTIVE MEMBERSHIP
+                  </button>
+                </div>
+              
+        </div>
+      </section>
+
+      <!-- Sticky Episode Cart Bar (Matches bottom bar of Screen 2 Mockup) -->
+      <div class="sticky-vod-checkout-bar" role="region" aria-label="Selected Episodes Cart Summary">
+        <div style="display:flex;align-items:center;gap:14px;">
+          <div style="width:40px;height:40px;border-radius:8px;background:var(--accent-gold-soft);border:1px solid var(--accent-gold);display:flex;align-items:center;justify-content:center;color:var(--accent-gold);font-weight:800;">
+            ▣
+          </div>
+          <div>
+            <div style="font-weight:700;font-size:0.94rem;">
+              Selected: 2 Episodes
+              (Ep 03 & Ep 04)
+              <span style="font-size:0.68rem;color:var(--accent-gold);margin-left:6px;">4K UHD</span>
+            </div>
+            <div style="font-size:0.76rem;color:var(--text-muted);">
+              Subtotal: <span class="tabular-nums">$2.98</span>
+              · <span style="color:var(--accent-diamond);font-weight:600;">❖ Diamond VIP: 100% OFF Applied</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:20px;">
+          <div style="text-align:right;">
+            <span style="font-size:0.66rem;color:var(--text-muted);display:block;font-weight:700;">PAYABLE DUE</span>
+            <span class="tabular-nums" style="font-size:1.45rem;font-weight:800;color:var(--accent-gold);">
+              $0.00 <span style="font-size:0.72rem;color:var(--text-muted);font-weight:500;">USD</span>
+            </span>
+          </div>
+
+          <button
+            type="button"
+            class="btn-primary-gold"
+            data-action="claim-selected-episodes"
+            data-series-id="series-neon-frontier"
+          >
+            ⚡ CLAIM &amp; STREAM INSTANTLY
+          </button>
+        </div>
+      </div>
+    </main>
+  
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- 4. View 3: Interactive Cinema Seat Selection Studio (Rows A-F) -->
+        <!-- ============================================================== -->
+        <div id="html-view-booking" data-view-section="booking" hidden>
+          
+    <main class="container">
+      <!-- Top Booking Progress Stepper & Lock Timer -->
+      <div class="seat-studio-topbar">
+        <div class="stepper-list" aria-label="Booking Progress Steps">
+          <button type="button" class="stepper-item done" data-action="open-change-showtime">
+            ✓ 1 Showtime
+          </button>
+          <span>—</span>
+          <span class="stepper-item current">● 2 Choose Seats</span>
+          <span>—</span>
+          <span class="stepper-item">3 Order Review</span>
+          <span>—</span>
+          <span class="stepper-item">4 Checkout</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div class="utility-btn" style="border-color:var(--border-gold);color:var(--accent-gold);">
+            <span>⏱ Lock Expiration:</span>
+            <span class="tabular-nums" id="seat-lock-timer-text">08:42</span>
+          </div>
+          <div class="utility-btn">
+            <span>▣ Screen Hall 3</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Split: Left Hall Seat Map | Right Order Details Sidebar -->
+      <section class="seat-studio-grid">
+        <!-- Left Hall Canvas Card -->
+        <div class="hall-canvas-card">
+          <div class="hall-header-row">
+            <div>
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:0.72rem;font-weight:700;">
+                <span style="color:var(--accent-gold);">IMAX LASER</span>
+                <span>·</span>
+                <span style="color:var(--accent-diamond);">Dolby Atmos 7.1</span>
+                <span>·</span>
+                <span style="color:var(--text-muted);">Legend Cinema – Eden Garden</span>
+              </div>
+              <h1 style="font-family:var(--font-display);font-size:1.55rem;font-weight:800;">
+                The Odyssey (IMAX 70mm)
+              </h1>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:8px;">
+              <select class="filter-select-mini" id="booking-movie-switcher" aria-label="Switch Movie">
+                <option value="movie-ebenezer" selected>The Odyssey (IMAX 70mm)</option><option value="movie-dune" >Avatar: Fire and Ash</option><option value="movie-phantom" >Superman (DCU Chapter One)</option><option value="movie-starlight" >Zootopia 2</option><option value="movie-cyber-odyssey" >Avengers: Doomsday</option><option value="movie-angkor-empire" >Mission: Impossible – The Final Reckoning</option><option value="movie-velocity-apex" >Dune: Messiah (Part III)</option><option value="movie-mekong-whisper" >Spider-Man: Brand New Day</option>
+              </select>
+
+              <div class="mode-switch-group" aria-label="Seat Map Zoom Controls">
+                <button type="button" class="mode-btn" data-action="zoom-seatmap" data-delta="-10">−</button>
+                <span class="tabular-nums" style="font-size:0.75rem;padding:0 8px;color:var(--text-secondary);">
+                  100%
+                </span>
+                <button type="button" class="mode-btn" data-action="zoom-seatmap" data-delta="10">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Curved IMAX Laser Screen Arc -->
+          <div class="imax-screen-container">
+            <div class="imax-curved-arc"></div>
+            <div class="imax-screen-caption">CURVED IMAX LASER SCREEN</div>
+          </div>
+
+          <!-- Interactive JavaScript Seat Grid (Rows F, E, D, C, B, A) -->
+          <div
+            class="seat-rows-wrapper"
+            style="transform:scale(1);transform-origin:top center;transition:transform 150ms ease;"
+            role="group"
+            aria-label="Interactive Hall Seat Map"
+          >
+            
+                  <div class="seat-row">
+                    <span class="seat-row-label">F</span>
+                    
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="F1"
+                            
+                            title="F1 — Standard Seat ($5.00)"
+                            aria-label="Seat F1 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            1
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="F2"
+                            
+                            title="F2 — Standard Seat ($5.00)"
+                            aria-label="Seat F2 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            2
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="F3"
+                            
+                            title="F3 — Standard Seat ($5.00)"
+                            aria-label="Seat F3 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            3
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="F4"
+                            
+                            title="F4 — Standard Seat ($5.00)"
+                            aria-label="Seat F4 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            4
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   seat-reserved"
+                            data-action="toggle-seat"
+                            data-seat-id="F5"
+                            disabled
+                            title="F5 — Standard Seat ($5.00)"
+                            aria-label="Seat F5 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            5
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   seat-reserved"
+                            data-action="toggle-seat"
+                            data-seat-id="F6"
+                            disabled
+                            title="F6 — Standard Seat ($5.00)"
+                            aria-label="Seat F6 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            6
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn  seat-selected "
+                            data-action="toggle-seat"
+                            data-seat-id="F7"
+                            
+                            title="F7 — Standard Seat ($5.00)"
+                            aria-label="Seat F7 Standard Seat $5.00"
+                            aria-pressed="true"
+                          >
+                            7
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn  seat-selected "
+                            data-action="toggle-seat"
+                            data-seat-id="F8"
+                            
+                            title="F8 — Standard Seat ($5.00)"
+                            aria-label="Seat F8 Standard Seat $5.00"
+                            aria-pressed="true"
+                          >
+                            8
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="F9"
+                            
+                            title="F9 — Standard Seat ($5.00)"
+                            aria-label="Seat F9 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            9
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="F10"
+                            
+                            title="F10 — Standard Seat ($5.00)"
+                            aria-label="Seat F10 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            10
+                          </button>
+                          
+                        
+                    <span class="seat-row-label">F</span>
+                  </div>
+                
+                  <div class="seat-row">
+                    <span class="seat-row-label">E</span>
+                    
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E1"
+                            
+                            title="E1 — Standard Seat ($5.00)"
+                            aria-label="Seat E1 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            1
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E2"
+                            
+                            title="E2 — Standard Seat ($5.00)"
+                            aria-label="Seat E2 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            2
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E3"
+                            
+                            title="E3 — Standard Seat ($5.00)"
+                            aria-label="Seat E3 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            3
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   seat-reserved"
+                            data-action="toggle-seat"
+                            data-seat-id="E4"
+                            disabled
+                            title="E4 — Standard Seat ($5.00)"
+                            aria-label="Seat E4 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            4
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   seat-reserved"
+                            data-action="toggle-seat"
+                            data-seat-id="E5"
+                            disabled
+                            title="E5 — Standard Seat ($5.00)"
+                            aria-label="Seat E5 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            5
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E6"
+                            
+                            title="E6 — Standard Seat ($5.00)"
+                            aria-label="Seat E6 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            6
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E7"
+                            
+                            title="E7 — Standard Seat ($5.00)"
+                            aria-label="Seat E7 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            7
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E8"
+                            
+                            title="E8 — Standard Seat ($5.00)"
+                            aria-label="Seat E8 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            8
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E9"
+                            
+                            title="E9 — Standard Seat ($5.00)"
+                            aria-label="Seat E9 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            9
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="E10"
+                            
+                            title="E10 — Standard Seat ($5.00)"
+                            aria-label="Seat E10 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            10
+                          </button>
+                          
+                        
+                    <span class="seat-row-label">E</span>
+                  </div>
+                
+                  <div class="seat-row">
+                    <span class="seat-row-label">D</span>
+                    
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D1"
+                            
+                            title="D1 — Standard Seat ($5.00)"
+                            aria-label="Seat D1 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            1
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   seat-reserved"
+                            data-action="toggle-seat"
+                            data-seat-id="D2"
+                            disabled
+                            title="D2 — Standard Seat ($5.00)"
+                            aria-label="Seat D2 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            2
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   seat-reserved"
+                            data-action="toggle-seat"
+                            data-seat-id="D3"
+                            disabled
+                            title="D3 — Standard Seat ($5.00)"
+                            aria-label="Seat D3 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            3
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D4"
+                            
+                            title="D4 — Standard Seat ($5.00)"
+                            aria-label="Seat D4 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            4
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D5"
+                            
+                            title="D5 — Standard Seat ($5.00)"
+                            aria-label="Seat D5 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            5
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D6"
+                            
+                            title="D6 — Standard Seat ($5.00)"
+                            aria-label="Seat D6 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            6
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D7"
+                            
+                            title="D7 — Standard Seat ($5.00)"
+                            aria-label="Seat D7 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            7
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D8"
+                            
+                            title="D8 — Standard Seat ($5.00)"
+                            aria-label="Seat D8 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            8
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D9"
+                            
+                            title="D9 — Standard Seat ($5.00)"
+                            aria-label="Seat D9 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            9
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn   "
+                            data-action="toggle-seat"
+                            data-seat-id="D10"
+                            
+                            title="D10 — Standard Seat ($5.00)"
+                            aria-label="Seat D10 Standard Seat $5.00"
+                            aria-pressed="false"
+                          >
+                            10
+                          </button>
+                          
+                        
+                    <span class="seat-row-label">D</span>
+                  </div>
+                
+                  <div class="seat-row">
+                    <span class="seat-row-label">C</span>
+                    
+                          <button
+                            type="button"
+                            class="seat-btn seat-vip  "
+                            data-action="toggle-seat"
+                            data-seat-id="C-V1"
+                            
+                            title="CV-1 — VIP Sofa ($8.50)"
+                            aria-label="Seat CV-1 VIP Sofa $8.50"
+                            aria-pressed="false"
+                          >
+                            V-1
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-vip  "
+                            data-action="toggle-seat"
+                            data-seat-id="C-V2"
+                            
+                            title="CV-2 — VIP Sofa ($8.50)"
+                            aria-label="Seat CV-2 VIP Sofa $8.50"
+                            aria-pressed="false"
+                          >
+                            V-2
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-vip  "
+                            data-action="toggle-seat"
+                            data-seat-id="C-V3"
+                            
+                            title="CV-3 — VIP Sofa ($8.50)"
+                            aria-label="Seat CV-3 VIP Sofa $8.50"
+                            aria-pressed="false"
+                          >
+                            V-3
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-vip  "
+                            data-action="toggle-seat"
+                            data-seat-id="C-V4"
+                            
+                            title="CV-4 — VIP Sofa ($8.50)"
+                            aria-label="Seat CV-4 VIP Sofa $8.50"
+                            aria-pressed="false"
+                          >
+                            V-4
+                          </button>
+                          <span class="seat-aisle-spacer"></span>
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-vip  "
+                            data-action="toggle-seat"
+                            data-seat-id="C-V5"
+                            
+                            title="CV-5 — VIP Sofa ($8.50)"
+                            aria-label="Seat CV-5 VIP Sofa $8.50"
+                            aria-pressed="false"
+                          >
+                            V-5
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-vip  "
+                            data-action="toggle-seat"
+                            data-seat-id="C-V6"
+                            
+                            title="CV-6 — VIP Sofa ($8.50)"
+                            aria-label="Seat CV-6 VIP Sofa $8.50"
+                            aria-pressed="false"
+                          >
+                            V-6
+                          </button>
+                          
+                        
+                    <span class="seat-row-label">C</span>
+                  </div>
+                
+                  <div class="seat-row">
+                    <span class="seat-row-label">B</span>
+                    
+                          <button
+                            type="button"
+                            class="seat-btn seat-diamond  "
+                            data-action="toggle-seat"
+                            data-seat-id="B-V1"
+                            
+                            title="BV-1 — Diamond Suite ($12.00)"
+                            aria-label="Seat BV-1 Diamond Suite $12.00"
+                            aria-pressed="false"
+                          >
+                            V-1
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-diamond  "
+                            data-action="toggle-seat"
+                            data-seat-id="B-V2"
+                            
+                            title="BV-2 — Diamond Suite ($12.00)"
+                            aria-label="Seat BV-2 Diamond Suite $12.00"
+                            aria-pressed="false"
+                          >
+                            V-2
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-diamond  "
+                            data-action="toggle-seat"
+                            data-seat-id="B-V3"
+                            
+                            title="BV-3 — Diamond Suite ($12.00)"
+                            aria-label="Seat BV-3 Diamond Suite $12.00"
+                            aria-pressed="false"
+                          >
+                            V-3
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-diamond  seat-reserved"
+                            data-action="toggle-seat"
+                            data-seat-id="B-V4"
+                            disabled
+                            title="BV-4 — Diamond Suite ($12.00)"
+                            aria-label="Seat BV-4 Diamond Suite $12.00"
+                            aria-pressed="false"
+                          >
+                            V-4
+                          </button>
+                          
+                        
+                    <span class="seat-row-label">B</span>
+                  </div>
+                
+                  <div class="seat-row">
+                    <span class="seat-row-label">A</span>
+                    
+                          <button
+                            type="button"
+                            class="seat-btn seat-diamond  "
+                            data-action="toggle-seat"
+                            data-seat-id="A-D1"
+                            
+                            title="AD-1 — Diamond Suite ($12.00)"
+                            aria-label="Seat AD-1 Diamond Suite $12.00"
+                            aria-pressed="false"
+                          >
+                            D-1
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-diamond  "
+                            data-action="toggle-seat"
+                            data-seat-id="A-D2"
+                            
+                            title="AD-2 — Diamond Suite ($12.00)"
+                            aria-label="Seat AD-2 Diamond Suite $12.00"
+                            aria-pressed="false"
+                          >
+                            D-2
+                          </button>
+                          
+                        
+                          <button
+                            type="button"
+                            class="seat-btn seat-diamond  "
+                            data-action="toggle-seat"
+                            data-seat-id="A-D3"
+                            
+                            title="AD-3 — Diamond Suite ($12.00)"
+                            aria-label="Seat AD-3 Diamond Suite $12.00"
+                            aria-pressed="false"
+                          >
+                            D-3
+                          </button>
+                          
+                        
+                    <span class="seat-row-label">A</span>
+                  </div>
+                
+          </div>
+
+          <!-- Seat Map Legend -->
+          <div class="seat-legend-bar">
+            <span class="legend-item"><span class="legend-swatch"></span> Available ($5.00)</span>
+            <span class="legend-item"><span class="legend-swatch sw-selected"></span> Selected</span>
+            <span class="legend-item"><span class="legend-swatch sw-vip"></span> VIP Sofa ($8.50)</span>
+            <span class="legend-item"><span class="legend-swatch sw-diamond"></span> Diamond Suite ($12)</span>
+            <span class="legend-item"><span class="legend-swatch sw-reserved"></span> Reserved</span>
+          </div>
+
+          <!-- Hall Technical Specs Strip -->
+          <div class="hall-tech-specs-grid">
+            <div class="tech-spec-box">
+              <div style="font-size:0.65rem;color:var(--text-muted);font-weight:700;">SPATIAL AUDIO</div>
+              <div style="font-weight:700;color:var(--text-primary);margin-top:2px;">64-Channel Atmos</div>
+            </div>
+            <div class="tech-spec-box">
+              <div style="font-size:0.65rem;color:var(--text-muted);font-weight:700;">PROJECTION</div>
+              <div style="font-weight:700;color:var(--text-primary);margin-top:2px;">Dual 4K Laser</div>
+            </div>
+            <div class="tech-spec-box">
+              <div style="font-size:0.65rem;color:var(--text-muted);font-weight:700;">SEATING COMFORT</div>
+              <div style="font-weight:700;color:var(--text-primary);margin-top:2px;">Zero-G Full Recline</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Order Details Sidebar -->
+        <aside class="order-sidebar-card" aria-label="Order Details and Live Price Calculation">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <h2 style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;">Order Details</h2>
+            <span class="tabular-nums" style="font-size:0.75rem;color:var(--accent-gold);font-weight:700;">#CFLX-8492D</span>
+          </div>
+
+          <div class="order-movie-mini">
+            <img
+              src="/src/assets/images/poster_the_odyssey_1796709659131.jpg"
+              data-crop-key="poster_ebenezer"
+              alt="The Odyssey (IMAX 70mm)"
+              class="order-movie-thumb"
+              referrerPolicy="no-referrer"
+            />
+            <div>
+              <div style="font-weight:700;font-size:0.95rem;margin-bottom:2px;">The Odyssey (IMAX 70mm)</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);">Legend Cinema – Eden Garden</div>
+              <div style="font-size:0.76rem;color:var(--accent-gold);font-weight:600;margin-top:4px;">
+                Mon, 07 Dec 2026 • 09:00 PM
+              </div>
+            </div>
+          </div>
+
+          <!-- Allocated Seats -->
+          <div>
+            <div style="font-size:0.68rem;font-weight:700;color:var(--text-muted);letter-spacing:0.05em;margin-bottom:8px;">
+              ALLOCATED SEATS (2)
+            </div>
+            <div class="allocated-seats-wrap">
+                    
+                          <button
+                            type="button"
+                            class="allocated-seat-tag"
+                            data-action="toggle-seat"
+                            data-seat-id="F7"
+                            title="Click to deselect seat F7"
+                          >
+                            <span>Seat F7 ($5.00)</span>
+                            <span>×</span>
+                          </button>
+                        
+                          <button
+                            type="button"
+                            class="allocated-seat-tag"
+                            data-action="toggle-seat"
+                            data-seat-id="F8"
+                            title="Click to deselect seat F8"
+                          >
+                            <span>Seat F8 ($5.00)</span>
+                            <span>×</span>
+                          </button>
+                        
+                  </div>
+          </div>
+
+          <!-- Active Membership Benefit Banner -->
+          <div style="padding:12px 14px;border-radius:var(--radius-md);background:rgba(245,158,11,0.08);border:1px solid var(--border-gold);">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;">
+              <span style="font-size:0.7rem;font-weight:800;color:var(--accent-gold);">
+                ❖ DIAMOND VIP BENEFIT
+              </span>
+              <span style="font-size:0.68rem;font-weight:800;color:var(--status-success);">
+                -25% AUTOMATIC
+              </span>
+            </div>
+            <p style="font-size:0.73rem;color:var(--text-secondary);line-height:1.4;margin-bottom:8px;">
+              Your Diamond VIP status unlocks $2.50 instant discount and free Gourmet Popcorn/Concession perks.
+            </p>
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+              <button
+                      type="button"
+                      class="utility-btn"
+                      style="font-size:0.68rem;padding:4px 8px;"
+                      data-action="toggle-proposal-30-mode"
+                    >
+                      Rate: 25% (Mockup Match)
+                    </button>
+              <button
+                      type="button"
+                      class="utility-btn"
+                      style="font-size:0.68rem;padding:4px 8px;border-color:var(--border-subtle);"
+                      data-action="toggle-free-ticket-perk"
+                    >
+                      Use 1 Free Theater Ticket (1 left)
+                    </button>
+            </div>
+          </div>
+
+          <!-- Recommended F&B Concessions Quick Add -->
+          <div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+              <span style="font-size:0.68rem;font-weight:700;color:var(--text-muted);letter-spacing:0.05em;">
+                RECOMMENDED F&amp;B
+              </span>
+              <button
+                      type="button"
+                      style="font-size:0.7rem;font-weight:700;color:var(--accent-gold);"
+                      data-action="toggle-free-snack-perk"
+                    >
+                      🎁 Apply Free Snack Perk
+                    </button>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              
+                  <button
+                    type="button"
+                    class="snack-item-card selected"
+                    data-action="toggle-snack"
+                    data-snack-id="snack-caramel-coldbrew"
+                  >
+                    <div style="text-align:left;">
+                      <div style="font-size:0.8rem;font-weight:700;color:var(--text-primary);">
+                        🍿 Caramel Crunch &amp; Cold Brew
+                      </div>
+                      <div style="font-size:0.7rem;color:var(--text-muted);">1x Large Popcorn + 1x Nitro Draft</div>
+                    </div>
+                    <span class="tabular-nums" style="font-size:0.8rem;font-weight:700;color:var(--accent-gold);">
+                      ✓ $3.50
+                    </span>
+                  </button>
+                
+                  <button
+                    type="button"
+                    class="snack-item-card "
+                    data-action="toggle-snack"
+                    data-snack-id="snack-truffle-duo"
+                  >
+                    <div style="text-align:left;">
+                      <div style="font-size:0.8rem;font-weight:700;color:var(--text-primary);">
+                        🍿 Truffle Butter Popcorn Combo
+                      </div>
+                      <div style="font-size:0.7rem;color:var(--text-muted);">1x Gourmet Truffle Popcorn + 1x Coke Zero</div>
+                    </div>
+                    <span class="tabular-nums" style="font-size:0.8rem;font-weight:700;color:var(--accent-gold);">
+                      + $4.50
+                    </span>
+                  </button>
+                
+                  <button
+                    type="button"
+                    class="snack-item-card "
+                    data-action="toggle-snack"
+                    data-snack-id="snack-nacho-supreme"
+                  >
+                    <div style="text-align:left;">
+                      <div style="font-size:0.8rem;font-weight:700;color:var(--text-primary);">
+                        🍿 VIP Nacho Cheese &amp; Iced Latte
+                      </div>
+                      <div style="font-size:0.7rem;color:var(--text-muted);">1x Warm Nacho Tray + 1x Signature Latte</div>
+                    </div>
+                    <span class="tabular-nums" style="font-size:0.8rem;font-weight:700;color:var(--accent-gold);">
+                      + $4.99
+                    </span>
+                  </button>
+                
+            </div>
+          </div>
+
+          <!-- Coupon & Loyalty Points Box (From PDF Proposal Objective 5) -->
+          <div style="display:flex;gap:8px;align-items:center;">
+            <input
+              type="text"
+              id="booking-coupon-input"
+              class="global-search-input"
+              style="padding:6px 10px;font-size:0.76rem;"
+              placeholder="Coupon (e.g. CINEFLEX10)"
+              value=""
+            />
+            <button type="button" class="utility-btn" data-action="apply-coupon-btn">
+              Apply
+            </button>
+            <button
+              type="button"
+              class="utility-btn"
+              style="border-color:var(--border-subtle);"
+              data-action="toggle-redeem-points"
+              title="Redeem 100 points per $1.00"
+            >
+              Use 480 Pts
+            </button>
+          </div>
+
+          <!-- Itemized Live Price Breakdown -->
+          <div class="price-lines-box">
+            <div class="price-line">
+              <span>Standard/VIP Tickets (2x)</span>
+              <span class="tabular-nums">$10.00</span>
+            </div>
+            <div class="price-line">
+              <span>Concession Add-on</span>
+              <span class="tabular-nums">$3.50</span>
+            </div>
+            <div class="price-line discount-line">
+                    <span>Diamond VIP Discount (-25%)</span>
+                    <span class="tabular-nums">-$2.50</span>
+                  </div>
+            
+            
+            
+            
+            <div class="price-line">
+              <span>Municipal Tax (8%)</span>
+              <span class="tabular-nums">$0.85</span>
+            </div>
+          </div>
+
+          <div class="total-payable-row">
+            <div>
+              <div style="font-weight:700;font-size:0.95rem;">Total Payable</div>
+              <span class="tabular-nums" style="font-size:0.76rem;color:var(--text-dim);text-decoration:line-through;">
+                      $14.35
+                    </span>
+            </div>
+            <div class="total-payable-val">$11.85</div>
+          </div>
+
+          <button
+            type="button"
+            class="btn-primary-gold"
+            style="width:100%;padding:13px;"
+            data-action="open-cinema-checkout"
+          >
+            PROCEED TO CHECKOUT →
+          </button>
+
+          <button
+            type="button"
+            class="btn-secondary-dark"
+            style="width:100%;padding:9px;font-size:0.78rem;"
+            data-action="open-change-showtime"
+          >
+            + Change Showtime / Date
+          </button>
+
+          <div style="text-align:center;font-size:0.72rem;color:var(--text-muted);">
+            ⚡ Instant Ticket Delivery via Email &amp; In-App QR Pass (+119 Loyalty Pts)
+          </div>
+        </aside>
+      </section>
+    </main>
+  
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- 5. View 4: Personal Library, Booked Tickets & Wishlist         -->
+        <!-- ============================================================== -->
+        <div id="html-view-library" data-view-section="library" hidden>
+          
+    <main class="container">
+      <!-- Account & Membership Perks Summary Banner -->
+      <section class="booking-filter-panel" style="margin-top:24px;">
+        <div class="filter-top-row">
+          <div>
+            <div class="section-kicker">PERSONAL ENTERTAINMENT VAULT &amp; REWARDS</div>
+            <h1 class="section-title">Alexander V.’s Library &amp; Passes</h1>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin-top:4px;">
+              Stream purchased 4K movies and series episodes anytime, inspect your QR cinema tickets, and track your active Diamond VIP perks.
+            </p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn-secondary-dark" data-action="open-auth-modal">
+              Edit Profile &amp; Account
+            </button>
+            <button type="button" class="btn-primary-gold" data-action="nav" data-view="digital">
+              + Browse Digital Store
+            </button>
+          </div>
+        </div>
+
+        <!-- Perks & Loyalty Tracker Grid (Requirement 7.1.3 & 7.4.16) -->
+        <div class="movies-grid-4" style="margin-top:12px;">
+          <div class="tech-spec-box">
+            <div style="font-size:0.68rem;color:var(--text-muted);font-weight:700;">CURRENT MEMBERSHIP TIER</div>
+            <div style="font-size:1.15rem;font-weight:800;color:var(--accent-gold);margin-top:4px;">
+              ❖ Diamond VIP (30% Off)
+            </div>
+          </div>
+          <div class="tech-spec-box">
+            <div style="font-size:0.68rem;color:var(--text-muted);font-weight:700;">FREE POPCORN / SNACKS PERK</div>
+            <div class="tabular-nums" style="font-size:1.15rem;font-weight:800;color:var(--text-primary);margin-top:4px;">
+              3 Remaining <span style="font-size:0.72rem;color:var(--status-success);">(up to $4.99)</span>
+            </div>
+          </div>
+          <div class="tech-spec-box">
+            <div style="font-size:0.68rem;color:var(--text-muted);font-weight:700;">FREE THEATER &amp; ONLINE TITLES</div>
+            <div class="tabular-nums" style="font-size:1.15rem;font-weight:800;color:var(--accent-diamond);margin-top:4px;">
+              1 Theater · 3 Online
+            </div>
+          </div>
+          <div class="tech-spec-box">
+            <div style="font-size:0.68rem;color:var(--text-muted);font-weight:700;">LOYALTY POINTS &amp; COUPONS</div>
+            <div class="tabular-nums" style="font-size:1.15rem;font-weight:800;color:var(--status-success);margin-top:4px;">
+              480 Pts · 2 Coupons
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Purchased Digital Movies & Series Library (Requirement 7.3.10 & 7.3.11) -->
+      <section class="content-section">
+        <div class="section-header-bar">
+          <div>
+            <div class="section-kicker">WATCH AT HOME LIBRARY</div>
+            <h2 class="section-title">Purchased Movies &amp; Series (2)</h2>
+          </div>
+        </div>
+
+        <div class="series-grid-3">
+          
+                <article class="series-card">
+                  <div class="series-thumb-wrap" data-action="stream-library-item" data-lib-id="lib-nf-ep-01">
+                    <img
+                      src="/src/assets/images/series_stranger_things_five_1796709837776.jpg"
+                      data-crop-key="ep_01"
+                      alt="Stranger Things (Season 5) — Ep 01: Chapter One: The Crawl"
+                      class="series-thumb-img"
+                      referrerPolicy="no-referrer"
+                    />
+                    <div class="series-thumb-scrim"></div>
+                    <div class="series-thumb-top">
+                      <span class="series-tag-gold">OWNED · READY TO STREAM</span>
+                      <span class="series-tag-dark">4K UHD · Dolby Vision</span>
+                    </div>
+                    <div class="series-thumb-bottom">
+                      <div class="series-ep-kicker">Digital Series Episode · 58m 12s</div>
+                      <h3 class="series-card-title">Stranger Things (Season 5) — Ep 01: Chapter One: The Crawl</h3>
+                    </div>
+                  </div>
+                  <div class="series-card-body">
+                    <div class="series-card-footer" style="border-top:none;padding-top:0;">
+                      <span style="font-size:0.74rem;color:var(--text-muted);">Unlocked 2026-11-18</span>
+                      <button
+                        type="button"
+                        class="btn-primary-gold"
+                        style="padding:8px 16px;font-size:0.78rem;"
+                        data-action="stream-library-item"
+                        data-lib-id="lib-nf-ep-01"
+                      >
+                        ▶ Play in 4K Player
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              
+                <article class="series-card">
+                  <div class="series-thumb-wrap" data-action="stream-library-item" data-lib-id="lib-cc-ep-01">
+                    <img
+                      src="/src/assets/images/series_the_last_of_us_two_1796709623136.jpg"
+                      data-crop-key="series_chrono"
+                      alt="The Last of Us (Season 2) — S2 Ep 01: Fracture Point Zero"
+                      class="series-thumb-img"
+                      referrerPolicy="no-referrer"
+                    />
+                    <div class="series-thumb-scrim"></div>
+                    <div class="series-thumb-top">
+                      <span class="series-tag-gold">OWNED · READY TO STREAM</span>
+                      <span class="series-tag-dark">4K HDR · Atmos</span>
+                    </div>
+                    <div class="series-thumb-bottom">
+                      <div class="series-ep-kicker">Digital Series Episode · 51m 10s</div>
+                      <h3 class="series-card-title">The Last of Us (Season 2) — S2 Ep 01: Fracture Point Zero</h3>
+                    </div>
+                  </div>
+                  <div class="series-card-body">
+                    <div class="series-card-footer" style="border-top:none;padding-top:0;">
+                      <span style="font-size:0.74rem;color:var(--text-muted);">Unlocked 2026-11-15</span>
+                      <button
+                        type="button"
+                        class="btn-primary-gold"
+                        style="padding:8px 16px;font-size:0.78rem;"
+                        data-action="stream-library-item"
+                        data-lib-id="lib-cc-ep-01"
+                      >
+                        ▶ Play in 4K Player
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              
+        </div>
+      </section>
+
+      <!-- Active Cinema Ticket Bookings & QR Passes (Requirement 7.1.2 & 7.2.8) -->
+      <section class="content-section">
+        <div class="section-header-bar">
+          <div>
+            <div class="section-kicker">THEATRICAL RESERVATIONS</div>
+            <h2 class="section-title">My Booked Cinema Tickets (1)</h2>
+          </div>
+        </div>
+
+        <div class="series-grid-3">
+          
+                <article class="tier-card">
+                  <div>
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+                      <span class="tabular-nums" style="font-size:0.76rem;font-weight:700;color:var(--accent-gold);">
+                        #CFLX-7821A
+                      </span>
+                      <span style="font-size:0.7rem;font-weight:700;color:var(--status-success);">CONFIRMED PASS</span>
+                    </div>
+                    <h3 style="font-family:var(--font-display);font-size:1.15rem;font-weight:700;margin-bottom:6px;">
+                      Avengers: Doomsday
+                    </h3>
+                    <p style="font-size:0.78rem;color:var(--text-secondary);margin-bottom:4px;">
+                      Legend Cinema – Eden Garden · Screen Hall 3 (IMAX 3D)
+                    </p>
+                    <p style="font-size:0.78rem;color:var(--accent-gold);font-weight:600;margin-bottom:12px;">
+                      Sun, 06 Dec 2026 • 07:30 PM
+                    </p>
+                    <div style="font-size:0.76rem;color:var(--text-muted);margin-bottom:14px;">
+                      <div><strong>Seats:</strong> E5, E6</div>
+                      <div><strong>Snacks:</strong> Caramel Crunch &amp; Cold Brew</div>
+                      <div><strong>Total Paid:</strong> <span class="tabular-nums">$11.85</span> (+118 Pts)</div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn-secondary-dark"
+                    style="width:100%;border-color:var(--border-gold);color:var(--accent-gold);"
+                    data-action="view-ticket-qr"
+                    data-booking-id="CFLX-7821A"
+                  >
+                    ▣ View Ticket Summary &amp; QR Code
+                  </button>
+                </article>
+              
+        </div>
+      </section>
+
+      <!-- My Wishlist (Requirement 7.3.12) -->
+      <section class="content-section">
+        <div class="section-header-bar">
+          <div>
+            <div class="section-kicker">SAVED FOR LATER</div>
+            <h2 class="section-title">My Wishlist (2)</h2>
+          </div>
+        </div>
+
+        <div class="movies-grid-4">
+                
+    <article class="movie-card">
+      <div class="movie-poster-wrap">
+        <img
+          src="/src/assets/images/poster_avatar_fire_ash_1796709969335.jpg"
+          data-crop-key="poster_dune"
+          alt="Avatar: Fire and Ash"
+          class="movie-poster-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="poster-overlay-top">
+          <div class="poster-score-tag">
+            ★ 8.8 <span style="display:block;font-size:0.62rem;color:var(--text-secondary);font-weight:500;">Trending</span>
+          </div>
+          <div class="poster-format-tag">
+            IMAX 70MM
+            <span style="display:block;font-size:0.6rem;color:var(--accent-gold);">4DX</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="poster-wishlist-btn wishlisted"
+          data-action="toggle-wishlist"
+          data-item-id="movie-dune"
+          aria-label="Toggle Wishlist for Avatar: Fire and Ash"
+          title="Saved in Wishlist"
+        >
+          ♥
+        </button>
+      </div>
+
+      <div class="movie-card-body">
+        <h3 class="movie-card-title" title="Avatar: Fire and Ash">Avatar: Fire and Ash</h3>
+        <div class="movie-card-meta">
+          <span>Sci-Fi / Adventure</span>
+          <span>·</span>
+          <span>2h 46m</span>
+          <span>·</span>
+          <span>PG-13</span>
+          
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="showtimes-label" style="margin-bottom:0;">AVAILABLE SHOWTIMES</span>
+          <button
+            type="button"
+            style="font-size:0.7rem;color:var(--accent-gold);font-weight:600;"
+            data-action="play-trailer"
+            data-title="Avatar: Fire and Ash"
+            data-subtitle="IMAX 70MM Official Trailer"
+          >
+            ▶ Trailer
+          </button>
+        </div>
+
+        <div class="showtimes-grid">
+          
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="01:15 PM"
+                  
+                >
+                  01:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="04:45 PM"
+                  
+                >
+                  04:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="08:00 PM"
+                  
+                >
+                  08:00 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="10:15 PM"
+                  
+                >
+                  10:15 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="11:45 PM"
+                  
+                >
+                  11:45 PM
+                </button>
+              
+                <button
+                  type="button"
+                  class="showtime-slot-btn "
+                  data-action="pick-showtime"
+                  data-movie-id="movie-dune"
+                  data-time="01:00 AM"
+                  
+                >
+                  01:00 AM
+                </button>
+              
+        </div>
+      </div>
+    </article>
+  
+                
+    <article class="series-card">
+      <div class="series-thumb-wrap" data-action="open-series-detail" data-series-id="series-shadow-syndicate">
+        <img
+          src="/src/assets/images/series_severance_two_1796709647062.jpg"
+          data-crop-key="series_shadow"
+          alt="Severance (Season 2)"
+          class="series-thumb-img"
+          referrerPolicy="no-referrer"
+        />
+        <div class="series-thumb-scrim"></div>
+        <div class="series-thumb-top">
+          <span class="series-tag-gold">FULL SEASON DROPPED</span>
+          <span class="series-tag-dark">Dolby Vision</span>
+        </div>
+        <div class="series-thumb-bottom">
+          <div class="series-ep-kicker">SEASON 1 · 10 EPISODES · 2025</div>
+          <h3 class="series-card-title">Severance (Season 2)</h3>
+        </div>
+      </div>
+
+      <div class="series-card-body">
+        <p class="series-card-desc">Mark Scout (Adam Scott) and the Macrodata Refinement team return to Lumon Industries’ severed floor to uncover the chilling truth behind Cold Harbor in Apple TV+’s record-breaking psychological thriller.</p>
+
+        <div class="series-card-footer">
+          <div class="series-price-block">
+            <div>Full Season Pass</div>
+            <div>
+              <span class="series-price-val">$12.99</span>
+              <span class="series-price-vip">
+                (Free for Diamond VIP)
+              </span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button
+              type="button"
+              class="utility-btn"
+              data-action="toggle-wishlist"
+              data-item-id="series-shadow-syndicate"
+              title="Toggle Wishlist"
+            >
+              ♥
+            </button>
+            <button
+              type="button"
+              class="btn-primary-gold"
+              style="padding:8px 14px;font-size:0.78rem;"
+              data-action="open-series-detail"
+              data-series-id="series-shadow-syndicate"
+            >
+              Season Pass
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+              </div>
+      </section>
+    </main>
+  
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- 6. View 5: Membership Perks Comparison Table & Contact Form    -->
+        <!-- ============================================================== -->
+        <div id="html-view-membership" data-view-section="membership" hidden>
+          
+    <main class="container">
+      
+    <section class="club-section-wrap" aria-label="CineFlex Club Privileges">
+      <div class="club-header-center">
+        <div class="section-kicker">❖ CINEFLEX CLUB PRIVILEGES</div>
+        <h2 class="section-title" style="margin-bottom:8px;">Unrivaled Perks in Theaters and at Home</h2>
+        <p style="font-size:0.86rem;color:var(--text-muted);">
+          One singular account for private screening room access, premiere ticket reservations, automatic 10%–30% tier discounts, free snacks, and digital streaming master files.
+        </p>
+      </div>
+
+      <div class="tiers-grid-3">
+        
+              <div class="tier-card  ">
+                <div>
+                  <div class="tier-top-bar">
+                    <span class="tier-name-label">
+                      PRO MEMBER
+                      
+                    </span>
+                    <span style="color:var(--accent-gold);font-size:0.95rem;">
+                      ◈
+                    </span>
+                  </div>
+
+                  <div class="tier-price-row">
+                    <span class="tier-price-big">$4.99</span>
+                    <span class="tier-price-period">/ month</span>
+                  </div>
+
+                  <p class="tier-tagline">Ideal for frequent moviegoers wanting early theater booking &amp; 10% VOD rental discounts.</p>
+
+                  <ul class="tier-perk-list">
+                    
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>10% Off all Regular &amp; 2D Cinema Tickets &amp; Digital Store purchases</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>48h Early Access to Advance Ticket Sales</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>$0.50 Discount on each Digital VOD Episode</span>
+                          </li>
+                        
+                          <li class="tier-perk-item perk-muted">
+                            <span class="perk-check">✕</span>
+                            <span>Free F&amp;B Popcorn Perks (Excluded)</span>
+                          </li>
+                        
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  class="btn-tier-select "
+                  data-action="select-membership-tier"
+                  data-tier="pro"
+                >
+                  JOIN PRO TIER
+                </button>
+              </div>
+            
+              <div class="tier-card tier-gold-card ">
+                <div>
+                  <div class="tier-top-bar">
+                    <span class="tier-name-label">
+                      GOLD TIER
+                      
+                    </span>
+                    <span style="color:var(--accent-gold);font-size:0.95rem;">
+                      ★
+                    </span>
+                  </div>
+
+                  <div class="tier-price-row">
+                    <span class="tier-price-big">$12.99</span>
+                    <span class="tier-price-period">/ month</span>
+                  </div>
+
+                  <p class="tier-tagline">Premium experience tier for cinephiles craving IMAX perks, free snacks above $8.99 &amp; digital bundles.</p>
+
+                  <ul class="tier-perk-list">
+                    
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>20% Off Movie &amp; Series Purchases + IMAX/4DX Tickets</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>Free Snacks (up to $4.99) on purchases above $8.99</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>1 Free Digital Movie or Series (Online) + 5 Episode Vouchers/mo</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>Exclusive Invite to Midnight Premieres</span>
+                          </li>
+                        
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  class="btn-tier-select gold-cta"
+                  data-action="select-membership-tier"
+                  data-tier="gold"
+                >
+                  UPGRADE TO GOLD
+                </button>
+              </div>
+            
+              <div class="tier-card tier-diamond-card active-user-tier">
+                <div>
+                  <div class="tier-top-bar">
+                    <span class="tier-name-label">
+                      DIAMOND VIP
+                       (SELECTED)
+                    </span>
+                    <span style="color:var(--accent-gold);font-size:0.95rem;">
+                      ❖
+                    </span>
+                  </div>
+
+                  <div class="tier-price-row">
+                    <span class="tier-price-big">$24.99</span>
+                    <span class="tier-price-period">/ month</span>
+                  </div>
+
+                  <p class="tier-tagline">The apex tier. Unlimited digital episode streaming, private VIP lounge access, and maximum theatrical savings.</p>
+
+                  <ul class="tier-perk-list">
+                    
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>25%–30% Flat Discount across all Cinema Formats &amp; VIP Lounges</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>100% Free Digital Episodes &amp; 3 Free Online Series/Movie Passes</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>1 Free Theater Movie Pass + Free Snack (up to $4.99) on every booking</span>
+                          </li>
+                        
+                          <li class="tier-perk-item ">
+                            <span class="perk-check">✓</span>
+                            <span>VIP Valet Parking + Zero Booking Fees &amp; Instant Cancellations</span>
+                          </li>
+                        
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  class="btn-tier-select gold-cta"
+                  data-action="select-membership-tier"
+                  data-tier="diamond"
+                >
+                  ✓ ACTIVE DIAMOND VIP PLAN
+                </button>
+              </div>
+            
+      </div>
+    </section>
+  
+
+      <!-- Section 6 of PDF Proposal: Official Membership Comparison Matrix -->
+      <section class="content-section">
+        <div class="section-header-bar">
+          <div>
+            <div class="section-kicker">OFFICIAL LOYALTY SPECIFICATION</div>
+            <h2 class="section-title">Membership Tier Perks &amp; Automatic Discounts Matrix</h2>
+          </div>
+        </div>
+
+        <div class="hall-canvas-card" style="padding:0;overflow-x:auto;">
+          <table style="width:100%;border-collapse:collapse;text-align:left;font-size:0.86rem;">
+            <thead>
+              <tr style="background:var(--bg-elevated);border-bottom:1px solid var(--border-strong);">
+                <th style="padding:16px 20px;">Feature / Privilege</th>
+                <th style="padding:16px 20px;color:var(--text-secondary);">Pro ($4.99/mo)</th>
+                <th style="padding:16px 20px;color:var(--accent-gold);">Gold ($12.99/mo)</th>
+                <th style="padding:16px 20px;color:var(--accent-diamond);">Diamond VIP ($24.99/mo)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border-subtle);">
+                <td style="padding:14px 20px;font-weight:600;">Discount on next movie or series purchases</td>
+                <td class="tabular-nums" style="padding:14px 20px;">10% Automatic</td>
+                <td class="tabular-nums" style="padding:14px 20px;color:var(--accent-gold);font-weight:700;">20% Automatic</td>
+                <td class="tabular-nums" style="padding:14px 20px;color:var(--accent-diamond);font-weight:700;">25%–30% Automatic</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-subtle);">
+                <td style="padding:14px 20px;font-weight:600;">Free snacks (up to $4.99)</td>
+                <td style="padding:14px 20px;color:var(--text-muted);">No</td>
+                <td style="padding:14px 20px;">Yes, for purchase above $8.99</td>
+                <td style="padding:14px 20px;color:var(--status-success);font-weight:600;">Yes, on every hall and seat booking</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-subtle);">
+                <td style="padding:14px 20px;font-weight:600;">Free movie or series at the theater</td>
+                <td style="padding:14px 20px;color:var(--text-muted);">No</td>
+                <td style="padding:14px 20px;color:var(--text-muted);">No</td>
+                <td style="padding:14px 20px;color:var(--accent-diamond);font-weight:700;">1 Free Theater Movie Pass</td>
+              </tr>
+              <tr>
+                <td style="padding:14px 20px;font-weight:600;">Free movies or series (online)</td>
+                <td style="padding:14px 20px;color:var(--text-muted);">No</td>
+                <td style="padding:14px 20px;color:var(--accent-gold);font-weight:700;">1 Free Online Title</td>
+                <td style="padding:14px 20px;color:var(--accent-diamond);font-weight:700;">3 Free Online Titles + Unlimited Episodes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Contact & Customer Concierge Section + Project Proposal Credits -->
+      <section class="content-section">
+        <div class="series-detail-top-grid">
+          <div class="hall-canvas-card">
+            <div class="section-kicker">CUSTOMER CONCIERGE &amp; SUPPORT</div>
+            <h2 class="section-title" style="margin-bottom:8px;">Contact CineFlex</h2>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:20px;">
+              Have a question about corporate IMAX hall bookings, VIP membership upgrades, or digital 4K playback? Send our concierge team a message.
+            </p>
+
+            <form id="cineflex-contact-form" style="display:flex;flex-direction:column;gap:14px;">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                <div>
+                  <label style="font-size:0.74rem;color:var(--text-secondary);display:block;margin-bottom:4px;">Your Name</label>
+                  <input type="text" required class="global-search-input" style="padding:10px 12px;" value="Alexander V." />
+                </div>
+                <div>
+                  <label style="font-size:0.74rem;color:var(--text-secondary);display:block;margin-bottom:4px;">Email Address</label>
+                  <input type="email" required class="global-search-input" style="padding:10px 12px;" value="alexander.v@cineflex.kh" />
+                </div>
+              </div>
+              <div>
+                <label style="font-size:0.74rem;color:var(--text-secondary);display:block;margin-bottom:4px;">Inquiry Topic</label>
+                <select class="global-search-input" style="padding:10px 12px;">
+                  <option>Cinema Seat Reservation &amp; VIP Lounge</option>
+                  <option>Digital Movie &amp; Series Store Support</option>
+                  <option>Pro, Gold &amp; Diamond VIP Membership Perks</option>
+                  <option>Private Hall &amp; Corporate Screening</option>
+                </select>
+              </div>
+              <div>
+                <label style="font-size:0.74rem;color:var(--text-secondary);display:block;margin-bottom:4px;">Message</label>
+                <textarea rows="4" required class="global-search-input" style="padding:10px 12px;" placeholder="How can our cinema concierge help you today?"></textarea>
+              </div>
+              <button type="submit" class="btn-primary-gold" style="align-self:flex-start;">
+                Send Message to Concierge
+              </button>
+            </form>
+          </div>
+
+          <div class="order-sidebar-card">
+            <div class="section-kicker">CINEFLEX IMAX &amp; VIP LOCATIONS</div>
+            <h3 style="font-family:var(--font-display);font-size:1.3rem;font-weight:800;">
+              Flagship Theaters &amp; VIP Concierge
+            </h3>
+            <p style="font-size:0.82rem;color:var(--text-secondary);line-height:1.55;">
+              Visit our flagship IMAX Laser, 4DX Kinetic, and Diamond VIP Private Lounges or reach out to our 24/7 digital streaming and box-office concierge desk.
+            </p>
+
+            <div style="padding:14px;border-radius:var(--radius-md);background:var(--bg-elevated);border:1px solid var(--border-subtle);font-size:0.8rem;">
+              <div style="color:var(--accent-gold);font-weight:700;margin-bottom:6px;">BOX OFFICE &amp; VIP LOUNGE HOURS</div>
+              <div style="font-weight:600;margin-bottom:14px;">Daily: 09:30 AM – 01:30 AM (7 Days a Week)</div>
+              <div style="color:var(--accent-gold);font-weight:700;margin-bottom:6px;">FLAGSHIP CINEMA PLEXES</div>
+              <ul style="list-style:none;display:flex;flex-direction:column;gap:4px;font-weight:600;">
+                <li>• Legend Cinema – Eden Garden (IMAX Laser 3D)</li>
+                <li>• Legend Cinema – Midtown Mall (4DX Kinetic)</li>
+                <li>• CineFlex IMAX Plex – Sorya Center (ScreenX 270°)</li>
+                <li>• CineFlex VIP Lounge – Chip Mong 271 (Gold Class)</li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              class="btn-secondary-dark"
+              style="width:100%;border-color:var(--border-gold);color:var(--accent-gold);"
+              data-action="nav"
+              data-view="booking"
+            >
+              Reserve VIP Lounge &amp; IMAX Seats →
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+  
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- 7. Static HTML Site Footer                                     -->
+        <!-- ============================================================== -->
+        
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-wordmark" style="margin-bottom:12px;">
+              Cine<span class="brand-flex">Flex</span>
+            </div>
+            <p style="max-width:34ch;line-height:1.6;margin-bottom:16px;">
+              Ultra-premium theatrical reservation alongside pristine 4K HDR digital stream rentals. Step into unmatched luxury cinema experiences and exclusive VIP privileges.
+            </p>
+            <div style="font-size:0.75rem;color:var(--text-dim);">
+              Enjoy your movie anywhere, anytime · PRO • GOLD • DIAMOND
+            </div>
+          </div>
+
+          <div>
+            <div class="footer-col-title">THEATRICAL &amp; FORMATS</div>
+            <ul class="footer-links">
+              <li><button type="button" data-action="select-format-jump" data-format="IMAX Laser">IMAX Laser Experience</button></li>
+              <li><button type="button" data-action="select-format-jump" data-format="4DX Kinetic">4DX Kinetic Motion</button></li>
+              <li><button type="button" data-action="select-format-jump" data-format="ScreenX 270°">Dolby Atmos &amp; ScreenX 270°</button></li>
+              <li><button type="button" data-action="select-format-jump" data-format="VIP Gold Class">VIP Private Lounges</button></li>
+              <li><button type="button" data-action="nav" data-view="booking">Gourmet Dine-In Cinema</button></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">PLATFORM &amp; VOD</div>
+            <ul class="footer-links">
+              <li><button type="button" data-action="nav" data-view="digital">Premier Early Access</button></li>
+              <li><button type="button" data-action="nav" data-view="digital">Digital Episode Store</button></li>
+              <li><button type="button" data-action="nav" data-view="membership">VIP Club Tiers</button></li>
+              <li><button type="button" data-action="nav" data-view="library">My Personal Library</button></li>
+              <li><button type="button" data-action="open-auth-modal">Gift Vouchers &amp; Coupons</button></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">HELP &amp; LEGAL</div>
+            <ul class="footer-links">
+              <li><button type="button" data-action="nav" data-view="membership">Customer Concierge</button></li>
+              <li><button type="button" data-action="nav" data-view="membership">Ticket Refund Policy</button></li>
+              <li><button type="button" data-action="nav" data-view="membership">Terms of Service</button></li>
+              <li><button type="button" data-action="nav" data-view="membership">Corporate Bookings</button></li>
+              <li><button type="button" data-action="reset-demo-state">Reset Demo Data</button></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <span style="font-weight:700;color:var(--text-secondary);">SECURED PAYMENT PARTNERS:</span>
+            <span class="series-tag-dark">ABA PAYWAY</span>
+            <span class="series-tag-dark">KHQR</span>
+            <span class="series-tag-dark">VISA</span>
+            <span class="series-tag-dark">MASTERCARD</span>
+            <span class="series-tag-dark">WING</span>
+            <span class="series-tag-dark">APPLE PAY</span>
+          </div>
+          <div>© 2026 CineFlex Entertainment Inc. All Rights Reserved.</div>
+        </div>
+      </div>
+    </footer>
+  
+      </div>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

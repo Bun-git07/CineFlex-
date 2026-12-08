@@ -139,7 +139,11 @@ export function applyCroppedImagesToDOM() {
   const nodes = document.querySelectorAll('img[data-crop-key]');
   nodes.forEach((node) => {
     const key = node.getAttribute('data-crop-key');
-    if (key && croppedCache[key] && node.getAttribute('src') !== croppedCache[key]) {
+    const currentSrc = node.getAttribute('src') || '';
+    if (currentSrc.startsWith('/src/assets/images/')) {
+      return;
+    }
+    if (key && croppedCache[key] && currentSrc !== croppedCache[key]) {
       node.setAttribute('src', croppedCache[key]);
     }
   });
